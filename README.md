@@ -1,12 +1,3 @@
----
-id: view-20261204-repo-readme
-kind: view
-status: active
-created: 2026-12-04
-updated: 2026-12-04
-tags: [readme]
----
-
 # Microduck plans
 <img src="pics/microduck_thought_graph.png" width="500" height="500" alt="microduck 지식 그래프">
 Pollen Robotics의 두 발 로봇 **microduck**을 내 입맛대로 학습시키기 위한 **계획 저장소**다.
