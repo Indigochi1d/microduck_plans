@@ -24,33 +24,33 @@ tags: [welcome, moc]
 ### 열린 결정 (사용자 확정 필요)
 | 결정 | decision_status | 확정 받는 곳 |
 |------|-----------------|--------------|
-| [[01-welcome/_graph/40-execution/decisions/reuse-pet-detect-for-door-detect]] | proposed | [[90-human-todo/01-welcome-before-robot]] 3 |
-| [[01-welcome/_graph/40-execution/decisions/three-class-door-model]] | proposed | [[90-human-todo/01-welcome-before-robot]] 3 |
-| [[01-welcome/_graph/40-execution/decisions/doorlock-then-bell-entry-signal]] | proposed | [[90-human-todo/01-welcome-before-robot]] 3 |
-| [[01-welcome/_graph/40-execution/decisions/welcome-as-autod-state]] | proposed | [[90-human-todo/01-welcome-before-robot]] 3 |
-| [[01-welcome/_graph/40-execution/decisions/map-based-door-navigation]] | proposed | [[90-human-todo/01-welcome-before-robot]] 3 |
-| [[01-welcome/_graph/40-execution/decisions/reuse-existing-greeting-motions]] | proposed | [[90-human-todo/01-welcome-before-robot]] 3 |
+| [[01-welcome/_graph/40-execution/decisions/reuse-pet-detect-for-door-detect]] | proposed | [[90-human-todo/01-welcome/01-before-robot]] 3 |
+| [[01-welcome/_graph/40-execution/decisions/three-class-door-model]] | proposed | [[90-human-todo/01-welcome/01-before-robot]] 3 |
+| [[01-welcome/_graph/40-execution/decisions/doorlock-then-bell-entry-signal]] | proposed | [[90-human-todo/01-welcome/01-before-robot]] 3 |
+| [[01-welcome/_graph/40-execution/decisions/welcome-as-autod-state]] | proposed | [[90-human-todo/01-welcome/01-before-robot]] 3 |
+| [[01-welcome/_graph/40-execution/decisions/map-based-door-navigation]] | proposed | [[90-human-todo/01-welcome/01-before-robot]] 3 |
+| [[01-welcome/_graph/40-execution/decisions/reuse-existing-greeting-motions]] | proposed | [[90-human-todo/01-welcome/01-before-robot]] 3 |
 
 ### 열린 작업
 | 작업 | 우선순위 | owner | 막힌 이유 | 체크리스트 항목 |
 |------|----------|-------|-----------|-----------------|
-| [[01-welcome/_graph/40-execution/tasks/decide-operating-hours]] | p1 | human | 충전 중 동작 확인은 로봇 필요 | [[90-human-todo/01-welcome-before-robot]] 1, [[90-human-todo/02-welcome-robot-arrival-checks]] 5 |
-| [[01-welcome/_graph/40-execution/tasks/survey-home-layout]] | p2 | human | 없음 | [[90-human-todo/01-welcome-before-robot]] 2 |
-| [[01-welcome/_graph/40-execution/tasks/choose-greeting-motions]] | p3 | human | 없음 | [[90-human-todo/01-welcome-before-robot]] 4 |
-| [[01-welcome/_graph/40-execution/tasks/decide-welcome-interrupt-rules]] | p3 | human | 없음 | [[90-human-todo/01-welcome-before-robot]] 5 |
-| [[01-welcome/_graph/40-execution/tasks/verify-mic-recording]] | p1 | human | 로봇 배송 | [[90-human-todo/02-welcome-robot-arrival-checks]] 1 |
-| [[01-welcome/_graph/40-execution/tasks/verify-tof-fitted]] | p1 | human | 로봇 배송 | [[90-human-todo/02-welcome-robot-arrival-checks]] 2 |
-| [[01-welcome/_graph/40-execution/tasks/verify-doorlock-audible]] | p1 | human | 로봇 배송, 마이크 확인 | [[90-human-todo/02-welcome-robot-arrival-checks]] 3 |
-| [[01-welcome/_graph/40-execution/tasks/record-doorlock-in-out]] | p2 | human | 로봇 배송 | [[90-human-todo/02-welcome-robot-arrival-checks]] 4 |
-| [[01-welcome/_graph/40-execution/tasks/test-tof-step-detection]] | p2 | human | 로봇 배송, ToF 확인 | [[90-human-todo/02-welcome-robot-arrival-checks]] 6 |
-| [[01-welcome/_graph/40-execution/tasks/record-sound-sessions]] | p2 | human | 로봇 배송, 마이크 / 게이트 확인 | [[90-human-todo/03-welcome-record-door-sounds]] |
+| [[01-welcome/_graph/40-execution/tasks/decide-operating-hours]] | p1 | human | 충전 중 동작 확인은 로봇 필요 | [[90-human-todo/01-welcome/01-before-robot]] 1, [[90-human-todo/01-welcome/02-robot-arrival-checks]] 5 |
+| [[01-welcome/_graph/40-execution/tasks/survey-home-layout]] | p2 | human | 없음 | [[90-human-todo/01-welcome/01-before-robot]] 2 |
+| [[01-welcome/_graph/40-execution/tasks/choose-greeting-motions]] | p3 | human | 없음 | [[90-human-todo/01-welcome/01-before-robot]] 4 |
+| [[01-welcome/_graph/40-execution/tasks/decide-welcome-interrupt-rules]] | p3 | human | 없음 | [[90-human-todo/01-welcome/01-before-robot]] 5 |
+| [[01-welcome/_graph/40-execution/tasks/verify-mic-recording]] | p1 | human | 로봇 배송 | [[90-human-todo/01-welcome/02-robot-arrival-checks]] 1 |
+| [[01-welcome/_graph/40-execution/tasks/verify-tof-fitted]] | p1 | human | 로봇 배송 | [[90-human-todo/01-welcome/02-robot-arrival-checks]] 2 |
+| [[01-welcome/_graph/40-execution/tasks/verify-doorlock-audible]] | p1 | human | 로봇 배송, 마이크 확인 | [[90-human-todo/01-welcome/02-robot-arrival-checks]] 3 |
+| [[01-welcome/_graph/40-execution/tasks/record-doorlock-in-out]] | p2 | human | 로봇 배송 | [[90-human-todo/01-welcome/02-robot-arrival-checks]] 4 |
+| [[01-welcome/_graph/40-execution/tasks/test-tof-step-detection]] | p2 | human | 로봇 배송, ToF 확인 | [[90-human-todo/01-welcome/02-robot-arrival-checks]] 6 |
+| [[01-welcome/_graph/40-execution/tasks/record-sound-sessions]] | p2 | human | 로봇 배송, 마이크 / 게이트 확인 | [[90-human-todo/01-welcome/03-record-door-sounds]] |
 
 ### 사람용 체크리스트
 | 체크리스트 | 진행 |
 |------------|------|
-| [[90-human-todo/01-welcome-before-robot]] | 항목 0/5, 행동 0/22 |
-| [[90-human-todo/02-welcome-robot-arrival-checks]] | 항목 0/7, 행동 0/34 |
-| [[90-human-todo/03-welcome-record-door-sounds]] | 항목 0/7, 행동 0/31 |
+| [[90-human-todo/01-welcome/01-before-robot]] | 항목 0/5, 행동 0/22 |
+| [[90-human-todo/01-welcome/02-robot-arrival-checks]] | 항목 0/7, 행동 0/34 |
+| [[90-human-todo/01-welcome/03-record-door-sounds]] | 항목 0/7, 행동 0/31 |
 
 ## Core Notes
 

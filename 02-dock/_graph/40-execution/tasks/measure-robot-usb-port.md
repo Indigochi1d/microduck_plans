@@ -9,7 +9,7 @@ priority: p2
 blocked_by: [로봇 배송]
 due:
 owner: human
-checklist: ["[[90-human-todo/05-dock-robot-hand-test]]"]
+checklist: ["[[90-human-todo/02-dock/02-robot-hand-test]]"]
 tags: [dock]
 ---
 

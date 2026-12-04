@@ -17,7 +17,7 @@ Pollen Robotics의 두 발 로봇 **microduck**을 내 입맛대로 학습시키
     20-workbench/   원문을 읽고 정리한 해석
     30-knowledge/   다른 목표에도 쓸 개념
     40-execution/   설계, 결정, 작업, 실행 절차(runbook)
-90-human-todo/    내가 할 일 체크리스트 (목표를 가로지름)
+90-human-todo/    내가 할 일 체크리스트 (목표별 폴더: 01-welcome/, 02-dock/)
 AGENTS.md         에이전트 작업 규칙
 ```
 

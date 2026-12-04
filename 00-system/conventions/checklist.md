@@ -22,13 +22,15 @@ tags: [system, checklist, human-todo]
 
 ```
 90-human-todo/
-  README.md                          전체 목록과 진행률 (kind: view)
-  NN-<goal-slug>-<objective-slug>.md 대목적 하나 = 체크리스트 하나 (kind: checklist)
+  README.md                    전체 목록과 진행률, 목표별로 나눔 (kind: view)
+  NN-<goal>/                   목표 하나 = 폴더 하나. 목표 디렉토리 이름과 같다 (예: 01-welcome)
+    NN-<objective-slug>.md     대목적 하나 = 체크리스트 하나 (kind: checklist)
 ```
 
 - 저장소 번호 구간: `00` 시스템, `01`~`89` 학습 목표, `90`~`99` 목표를 가로지르는 사람용 모음.
-- 파일 번호 `NN`은 **하는 순서**다. 목표가 달라도 한 줄로 이어서 번호를 붙인다.
-- 파일 이름에 목표 이름을 넣는다. 예: `03-welcome-record-door-sounds.md`
+- 폴더 이름은 목표 디렉토리 이름과 같게 한다.
+- 파일 번호 `NN`은 **그 목표 안에서 하는 순서**다. 목표끼리는 나란히 할 수 있으므로 번호를 잇지 않는다. 목표 사이 순서는 README와 `depends_on`으로 적는다.
+- 예: `90-human-todo/01-welcome/03-record-door-sounds.md`, wikilink는 `[[90-human-todo/01-welcome/03-record-door-sounds]]`
 
 ## 문서 구조
 
@@ -117,7 +119,7 @@ tags: []
 
 **언제**: 세션을 시작할 때, 사용자가 "체크했어", "했어" 같은 말을 할 때, 작업을 고르기 전에.
 
-1. `90-human-todo/*.md`(README 제외)를 읽고 항목(`###`)마다 체크된 행동 수와 결과 표를 본다.
+1. `90-human-todo/*/*.md`(README 제외)를 읽고 항목(`###`)마다 체크된 행동 수와 결과 표를 본다.
    - 항목 아래 행동이 **모두** 체크됨 = 항목 끝
    - 일부만 체크됨 = 진행 중
 2. 새로 끝난 항목:

@@ -111,9 +111,9 @@ tags: [dock, human-todo, 3d-print]
 ## 세부 방법
 
 ### 1. 양산형인지 확인
-dock은 로봇 자신의 USB-C 포트로 충전한다. 레포에 따르면 **베타 보드는 USB-C로 충전이 안 되고**, Pollen은 "양산형에는 온보드 충전이 있다"고 답했다 ([이슈 #174](https://github.com/pollen-robotics/microduck/issues/174)). 크리스마스 전 배송 제품이면 양산형일 가능성이 높지만, 실제 충전은 로봇이 와야 확정된다 → [로봇 도착 후 체크리스트](05-dock-robot-hand-test.md) 1번.
+dock은 로봇 자신의 USB-C 포트로 충전한다. 레포에 따르면 **베타 보드는 USB-C로 충전이 안 되고**, Pollen은 "양산형에는 온보드 충전이 있다"고 답했다 ([이슈 #174](https://github.com/pollen-robotics/microduck/issues/174)). 크리스마스 전 배송 제품이면 양산형일 가능성이 높지만, 실제 충전은 로봇이 와야 확정된다 → [로봇 도착 후 체크리스트](02-robot-hand-test.md) 1번.
 
-작업 노트: [verify-usbc-onboard-charging](../02-dock/_graph/40-execution/tasks/verify-usbc-onboard-charging.md)
+작업 노트: [verify-usbc-onboard-charging](../../02-dock/_graph/40-execution/tasks/verify-usbc-onboard-charging.md)
 
 ### 2. 출력 방법 정하기
 | 방법 | 맞으면 |
@@ -125,7 +125,7 @@ dock은 로봇 자신의 USB-C 포트로 충전한다. 레포에 따르면 **베
 - 레포 프로젝트는 Bambu Lab P1S 기준이다. 판 1, 2, 3이 커서 출력판이 작으면 안 들어갈 수 있다. 슬라이서에 STL을 넣어 먼저 본다.
 - 두 색이 안 되면 태그는 일시정지로 색을 바꾼다 (방법 6).
 
-작업 노트: [choose-dock-print-method](../02-dock/_graph/40-execution/tasks/choose-dock-print-method.md)
+작업 노트: [choose-dock-print-method](../../02-dock/_graph/40-execution/tasks/choose-dock-print-method.md)
 
 ### 3. 파일 받기
 레포 폴더: `https://github.com/Indigochi1d/microduck-playground/tree/main/hardware/microdock-v3`
@@ -138,7 +138,7 @@ dock은 로봇 자신의 USB-C 포트로 충전한다. 레포에 따르면 **베
 
 파일을 열고 오른쪽 위 "Download raw file" 버튼으로 받는다.
 
-작업 노트: [print-dock-parts](../02-dock/_graph/40-execution/tasks/print-dock-parts.md)
+작업 노트: [print-dock-parts](../../02-dock/_graph/40-execution/tasks/print-dock-parts.md)
 
 ### 4. 부품 주문하기
 | 부품 | 제품 | 어디서 | 가격 (2026-11) |
@@ -152,12 +152,12 @@ dock은 로봇 자신의 USB-C 포트로 충전한다. 레포에 따르면 **베
 - 비슷한 알리 제품으로 바꾸고 싶으면 먼저 에이전트와 치수를 비교한다.
 - 케이블 플러그는 폭 12.3mm, 두께 6.4mm 이하. 굵거나 뻣뻣하면 떠 있는 덮개를 민다.
 
-작업 노트: [buy-dock-parts](../02-dock/_graph/40-execution/tasks/buy-dock-parts.md)
+작업 노트: [buy-dock-parts](../../02-dock/_graph/40-execution/tasks/buy-dock-parts.md)
 
 ### 5. 시험판
 판 7은 덮개 중에서 어댑터가 들어가는 부분만 잘라 놓은 것이다. 판 5와 같이 뒤집어서 그리드 서포트로 뽑는다. 여기서 맞으면 본 덮개도 맞는다.
 
-작업 노트: [print-dock-parts](../02-dock/_graph/40-execution/tasks/print-dock-parts.md)
+작업 노트: [print-dock-parts](../../02-dock/_graph/40-execution/tasks/print-dock-parts.md)
 
 ### 6. 본 부품 출력
 공통: PLA, 0.4mm 노즐, 0.20mm 층.
@@ -175,25 +175,25 @@ dock은 로봇 자신의 USB-C 포트로 충전한다. 레포에 따르면 **베
 - 태그를 한 색 프린터로 뽑을 때: 슬라이서에서 판 6의 1.6mm 층에 일시정지를 넣고, 멈추면 흰색으로 바꾼다.
 - 덮개는 로봇이 미끄러지는 옆벽과 바닥이 위를 보고 출력된다. 그 면은 깨끗해야 한다.
 
-작업 노트: [print-dock-parts](../02-dock/_graph/40-execution/tasks/print-dock-parts.md) · 절차: [dock-printing](../02-dock/_graph/40-execution/runbooks/dock-printing.md)
+작업 노트: [print-dock-parts](../../02-dock/_graph/40-execution/tasks/print-dock-parts.md) · 절차: [dock-printing](../../02-dock/_graph/40-execution/runbooks/dock-printing.md)
 
 ### 7. 조립하기
 나사와 접착제가 없다. 설명서 그림을 보며 한다.
 - 핀: 필라멘트 끝을 비스듬히 잘라 넣고, 다 들어가면 바짝 자른다. 끼운 곳이 이미 단단하면 생략해도 된다고 레포에 쓰여 있다.
 - 케이블 고리 7cm는 덮개가 위로 15mm, 좌우로 16mm 움직일 여유다. 팽팽하면 덮개가 한쪽으로 끌린다.
 
-작업 노트: [assemble-dock](../02-dock/_graph/40-execution/tasks/assemble-dock.md) · 절차: [dock-assembly](../02-dock/_graph/40-execution/runbooks/dock-assembly.md)
+작업 노트: [assemble-dock](../../02-dock/_graph/40-execution/tasks/assemble-dock.md) · 절차: [dock-assembly](../../02-dock/_graph/40-execution/runbooks/dock-assembly.md)
 
 ### 8. 로봇 없이 확인
 - 덮개는 위·좌우로는 부드럽게 움직이고 놓으면 돌아와야 한다. 계란 쪽으로는 단단해야 한다.
 - 휴대폰 시험은 자석 팁 → 어댑터 → 꺾임 어댑터 → 케이블 → 충전기 전체 경로를 본다. 로봇 쪽 문제와 dock 쪽 문제를 나눠 볼 수 있다.
 - 둘 자리: 도킹할 때 로봇이 dock을 최대 약 3 N으로 민다. 벽에 붙이고 바닥판을 테이프로 붙인다. 로봇은 dock 약 20cm 앞에서 돌아서 앉는다.
 
-작업 노트: [assemble-dock](../02-dock/_graph/40-execution/tasks/assemble-dock.md)
+작업 노트: [assemble-dock](../../02-dock/_graph/40-execution/tasks/assemble-dock.md)
 
 ## 근거
-- [02-dock 할 일 개요](../02-dock/tasks.md)
-- [출력과 조립 설명](../02-dock/02-print-and-build.md)
-- [출력 절차 (runbook)](../02-dock/_graph/40-execution/runbooks/dock-printing.md)
-- [조립 절차 (runbook)](../02-dock/_graph/40-execution/runbooks/dock-assembly.md)
-- [체크리스트 규칙](../00-system/conventions/checklist.md)
+- [02-dock 할 일 개요](../../02-dock/tasks.md)
+- [출력과 조립 설명](../../02-dock/02-print-and-build.md)
+- [출력 절차 (runbook)](../../02-dock/_graph/40-execution/runbooks/dock-printing.md)
+- [조립 절차 (runbook)](../../02-dock/_graph/40-execution/runbooks/dock-assembly.md)
+- [체크리스트 규칙](../../00-system/conventions/checklist.md)

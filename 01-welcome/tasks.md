@@ -13,7 +13,7 @@ tags: [welcome, tasks]
 
 🔴 꼭 먼저 · 🟠 보통 · ⚪ 나중
 
-## 지금 할 수 있는 것 → [로봇 오기 전 체크리스트](../90-human-todo/01-welcome-before-robot.md)
+## 지금 할 수 있는 것 → [로봇 오기 전 체크리스트](../90-human-todo/01-welcome/01-before-robot.md)
 
 | 할 일 | 우선 |
 |-------|------|
@@ -23,7 +23,7 @@ tags: [welcome, tasks]
 | 반기기 동작 고르기 | ⚪ |
 | 끼어들기 규칙 정하기 | ⚪ |
 
-## 로봇이 오면 (크리스마스 전 배송 예정) → [로봇 도착 체크리스트](../90-human-todo/02-welcome-robot-arrival-checks.md)
+## 로봇이 오면 (크리스마스 전 배송 예정) → [로봇 도착 체크리스트](../90-human-todo/01-welcome/02-robot-arrival-checks.md)
 
 | 할 일 | 우선 |
 |-------|------|
@@ -34,7 +34,7 @@ tags: [welcome, tasks]
 | 충전하면서 켜 둘 수 있는지 | 🟠 |
 | 현관 단차 실험 | 🟠 |
 
-## 그다음 → [녹음 체크리스트](../90-human-todo/03-welcome-record-door-sounds.md)
+## 그다음 → [녹음 체크리스트](../90-human-todo/01-welcome/03-record-door-sounds.md)
 
 | 할 일 | 우선 |
 |-------|------|

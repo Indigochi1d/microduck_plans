@@ -19,7 +19,7 @@ tags: [welcome, human-todo, audio, dataset]
 
 > **대목적**: 현관 소리 AI(도어락 / 종 / 그 밖)를 학습시킬 녹음을 최소 목표량만큼 모으기 위함. 들어옴 60회, 나감 20회, 생활 소음 2시간, 헷갈리는 소리 소리마다 5회.
 
-시작 전에: [로봇 도착 체크리스트](02-welcome-robot-arrival-checks.md) 1번(녹음 됨)과 3번(먼 방에서 들림). **세션마다 다른 날에, 1시간 안에** 한다.
+시작 전에: [로봇 도착 체크리스트](02-robot-arrival-checks.md) 1번(녹음 됨)과 3번(먼 방에서 들림). **세션마다 다른 날에, 1시간 안에** 한다.
 
 🔴 꼭 먼저 · 🟠 보통 · ⚪ 나중
 
@@ -33,7 +33,7 @@ tags: [welcome, human-todo, audio, dataset]
 - [ ] 랩 근처 3곳을 들어 도어락과 종이 둘 다 들리는지 확인하기
 
 ### 2. 세션 B: 거실, 서서, 들어옴 20 / 나감 10회 🔴
-- [ ] [도착 체크리스트](02-welcome-robot-arrival-checks.md) 4번을 했는지 보기 (했으면 이 항목 전부 체크)
+- [ ] [도착 체크리스트](02-robot-arrival-checks.md) 4번을 했는지 보기 (했으면 이 항목 전부 체크)
 - [ ] 거실에서 25분 녹음 시작하기, 이름 `B_living_stand`
 - [ ] 나가기 → 들어오기, 들어옴 20 / 나감 10회가 되게, 매번 랩
 - [ ] 파일과 `laps.txt`를 옮기고 3곳 들어 보기
@@ -103,7 +103,7 @@ scp microduck@<로봇 주소>:/var/tmp/2026-12-27_A_*.wav microduck-data/raw/202
 - "3곳 들어 보기"는 Audacity로 파일을 열고 랩 시각 근처를 듣는 것이다.
 - 이 양은 비슷한 크기의 소리 모델을 보고 잡은 추정이다. 첫 모델이 부족하면 권장량(들어옴 120 / 나감 40회, 생활 소음 3시간, 소리마다 10회)까지 늘린다.
 
-작업 노트: [record-sound-sessions](../01-welcome/_graph/40-execution/tasks/record-sound-sessions.md)
+작업 노트: [record-sound-sessions](../../01-welcome/_graph/40-execution/tasks/record-sound-sessions.md)
 
 ### 3. 세션 C
 마이크가 머리에 있어서 걷는 동안 모터와 발소리가 크게 섞인다. 실제로는 로봇이 돌아다니다가 소리를 들으므로 가장 중요한 데이터다.
@@ -133,7 +133,7 @@ arecord -D plughw:aic3104,0 -f S16_LE -r 16000 -c 1 -d 60 /var/tmp/<날짜>_F_li
 로봇이 크리스마스 무렵에 오니 캐럴과 방울 소리를 모으기 좋은 때다.
 
 ## 근거
-- [녹음 절차 (runbook)](../01-welcome/_graph/40-execution/runbooks/sound-data-recording.md)
-- [소리 학습 설명](../01-welcome/03-sound-training.md)
-- [결정: 도어락 → 종 순서](../01-welcome/_graph/40-execution/decisions/doorlock-then-bell-entry-signal.md)
-- [체크리스트 규칙](../00-system/conventions/checklist.md)
+- [녹음 절차 (runbook)](../../01-welcome/_graph/40-execution/runbooks/sound-data-recording.md)
+- [소리 학습 설명](../../01-welcome/03-sound-training.md)
+- [결정: 도어락 → 종 순서](../../01-welcome/_graph/40-execution/decisions/doorlock-then-bell-entry-signal.md)
+- [체크리스트 규칙](../../00-system/conventions/checklist.md)

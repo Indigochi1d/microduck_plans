@@ -13,7 +13,7 @@ tags: [dock, tasks]
 
 🔴 꼭 먼저 · 🟠 보통 · ⚪ 나중
 
-## 지금 할 수 있는 것 → [dock 출력·조립 체크리스트](../90-human-todo/04-dock-print-and-build.md)
+## 지금 할 수 있는 것 → [dock 출력·조립 체크리스트](../90-human-todo/02-dock/01-print-and-build.md)
 
 | 할 일 | 우선 |
 |-------|------|
@@ -27,7 +27,7 @@ tags: [dock, tasks]
 | 로봇 없이 확인, dock 둘 자리 정하기 | 🟠 |
 | 결정 2개 확정 ([decisions.md](decisions.md)) | 🟠 |
 
-## 로봇이 오면 → [손 도킹 체크리스트](../90-human-todo/05-dock-robot-hand-test.md)
+## 로봇이 오면 → [손 도킹 체크리스트](../90-human-todo/02-dock/02-robot-hand-test.md)
 
 | 할 일 | 우선 |
 |-------|------|

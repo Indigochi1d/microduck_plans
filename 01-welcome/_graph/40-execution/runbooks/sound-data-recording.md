@@ -20,7 +20,7 @@ tags: [runbook, audio, dataset]
 - [[01-welcome/_graph/40-execution/tasks/record-sound-sessions]]
 - [[01-welcome/_graph/30-knowledge/concepts/event-sound-clip-labeling]]
 - [[01-welcome/_graph/30-knowledge/concepts/session-level-validation-split]]
-- 사람용 체크리스트: [[90-human-todo/03-welcome-record-door-sounds]]
+- 사람용 체크리스트: [[90-human-todo/01-welcome/03-record-door-sounds]]
 
 ## 목적
 door-detect 3클래스 학습에 쓸 데이터를 로봇 마이크로 모은다.

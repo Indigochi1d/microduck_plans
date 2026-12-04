@@ -44,7 +44,7 @@ tags: [dock, policy, autonomy]
 
 ## 그래서 순서
 1. 로봇이 USB-C로 충전되는지 확인
-2. 손으로 도킹해서 하드웨어 문제를 먼저 찾기 → [손 도킹 체크리스트](../90-human-todo/05-dock-robot-hand-test.md)
+2. 손으로 도킹해서 하드웨어 문제를 먼저 찾기 → [손 도킹 체크리스트](../90-human-todo/02-dock/02-robot-hand-test.md)
 3. 정책을 로봇에 올려 엉덩이 이동만 시험 (dock 없이, 다음엔 dock에)
 4. 태그 찾기, 돌기, 앉기 전환, USB 전원 감지, 이탈을 붙이기. Welcome처럼 autod 상태로 넣는 것을 검토
 5. 실사용

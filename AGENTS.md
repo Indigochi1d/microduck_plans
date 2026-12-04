@@ -35,9 +35,10 @@ microduck_plans/
       20-workbench/       해석 노트
       30-knowledge/       재사용 개념
       40-execution/       프로젝트, 결정, 작업, runbook
-  90-human-todo/          사람이 할 일 체크리스트 (목표를 가로지름)
-    README.md             체크리스트 목록과 진행률
-    NN-<goal>-<objective>.md  대목적 하나 = 체크리스트 하나. NN은 하는 순서
+  90-human-todo/          사람이 할 일 체크리스트 (모든 목표를 한곳에)
+    README.md             체크리스트 목록과 진행률 (목표별)
+    NN-<goal>/            목표 하나 = 폴더 하나 (예: 01-welcome)
+      NN-<objective>.md   대목적 하나 = 체크리스트 하나. NN은 그 목표 안에서 하는 순서
 ```
 
 번호 구간: `00` 시스템, `01`~`89` 학습 목표, `90`~`99` 목표를 가로지르는 사람용 모음.

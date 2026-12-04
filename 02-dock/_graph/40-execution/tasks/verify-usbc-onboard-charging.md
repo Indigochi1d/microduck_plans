@@ -9,7 +9,7 @@ priority: p1
 blocked_by: [로봇 배송]
 due:
 owner: human
-checklist: ["[[90-human-todo/04-dock-print-and-build]]", "[[90-human-todo/05-dock-robot-hand-test]]"]
+checklist: ["[[90-human-todo/02-dock/01-print-and-build]]", "[[90-human-todo/02-dock/02-robot-hand-test]]"]
 tags: [dock]
 ---
 
@@ -18,7 +18,7 @@ tags: [dock]
 ## Related
 - [[02-dock/_graph/10-lake/sources/microduck-issue-174-2026-12-04]]
 - [[02-dock/_graph/40-execution/decisions/build-microdock-v3]]
-- [[01-welcome/_graph/40-execution/tasks/decide-operating-hours]]: 02 체크리스트 5번(충전하면서 켜 둘 수 있는지)과 같은 때 한다
+- [[01-welcome/_graph/40-execution/tasks/decide-operating-hours]]: 01-welcome/02 체크리스트 5번(충전하면서 켜 둘 수 있는지)과 같은 때 한다
 
 ## Task
 dock은 로봇 자신의 USB-C 포트로 충전한다. 베타 보드는 USB-C가 5V 레일에만 닿아 충전이 안 되고, Pollen은 양산형에 온보드 충전이 있다고 답했다. 로봇이 오기 전에는 주문 정보로 양산형인지 보고, 오면 실제로 충전되는지 본다.

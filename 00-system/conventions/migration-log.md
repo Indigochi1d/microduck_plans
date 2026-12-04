@@ -86,3 +86,19 @@ tags: [system, migration]
 | 새 체크리스트 | `90-human-todo/04-dock-print-and-build.md`, `05-dock-robot-hand-test.md` |
 | 연결 | 01-welcome `decide-operating-hours`와 체크리스트 01 방법 1에 dock 링크 추가 |
 
+## 2026-12-04 (4차): `90-human-todo/`를 목표별 폴더로 나눔
+
+이유: 사용자가 체크리스트를 목표(01-welcome, 02-dock)별로 나눠 보고 싶어 했다.
+
+| 이전 | 이후 |
+|------|------|
+| `90-human-todo/01-welcome-before-robot.md` | `90-human-todo/01-welcome/01-before-robot.md` |
+| `90-human-todo/02-welcome-robot-arrival-checks.md` | `90-human-todo/01-welcome/02-robot-arrival-checks.md` |
+| `90-human-todo/03-welcome-record-door-sounds.md` | `90-human-todo/01-welcome/03-record-door-sounds.md` |
+| `90-human-todo/04-dock-print-and-build.md` | `90-human-todo/02-dock/01-print-and-build.md` |
+| `90-human-todo/05-dock-robot-hand-test.md` | `90-human-todo/02-dock/02-robot-hand-test.md` |
+
+- 파일 번호는 목표 안에서 하는 순서로 바꿨다 (전에는 목표를 가로질러 한 줄). 체크리스트 `id`는 그대로 둬서 `depends_on`은 바뀌지 않는다.
+- 모든 wikilink와 상대 링크를 새 경로로 고쳤다. 위 기록들의 옛 파일 이름은 당시 기록이라 그대로 둔다.
+- 규칙 갱신: [[00-system/conventions/checklist]] "위치와 이름", [[AGENTS]] 구조도, [[00-system/conventions/frontmatter]] 위치.
+

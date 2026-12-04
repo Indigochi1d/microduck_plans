@@ -25,7 +25,7 @@ autod에는 표현 동작이 이미 있다. 넘어질 위험도 검증되어 있
 
 ## 고를 것 (내 취향)
 
-고르기는 [로봇 오기 전 체크리스트](../90-human-todo/01-welcome-before-robot.md) 4번에서 한다. 후보:
+고르기는 [로봇 오기 전 체크리스트](../90-human-todo/01-welcome/01-before-robot.md) 4번에서 한다. 후보:
 
 - 고개 들어 올려다보기
 - Quack burst

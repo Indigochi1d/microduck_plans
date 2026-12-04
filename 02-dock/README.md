@@ -22,7 +22,7 @@ microduck 배터리는 약 1시간이다. **3D 프린터로 출력한 충전 doc
 - **계획 단계.** 프린터와 출력 방법은 아직 정하지 않았고, 부품도 사지 않았다.
 - dock 설계 파일과 도킹·이탈 정책 파일은 레포에 있다. **다만 정책은 로봇에서 돈 적이 없고, 로봇 쪽 코드(태그 찾기, USB 전원 감지로 멈추기 등)는 없다** → [03-auto-docking.md](03-auto-docking.md)
 - **확인 안 된 전제가 하나 있다:** 로봇이 USB-C로 충전되는가. 베타 보드는 안 되고, Pollen은 양산형에는 된다고 답했다.
-- 내가 할 일: [dock 출력·조립 체크리스트](../90-human-todo/04-dock-print-and-build.md) (지금), [손 도킹 체크리스트](../90-human-todo/05-dock-robot-hand-test.md) (로봇 도착 후)
+- 내가 할 일: [dock 출력·조립 체크리스트](../90-human-todo/02-dock/01-print-and-build.md) (지금), [손 도킹 체크리스트](../90-human-todo/02-dock/02-robot-hand-test.md) (로봇 도착 후)
 
 ## 진행 단계
 
@@ -48,7 +48,7 @@ microduck 배터리는 약 1시간이다. **3D 프린터로 출력한 충전 doc
 | - | [tasks.md](tasks.md) | 할 일 개요 |
 
 ## 01-welcome과의 관계
-- 켜둘 시간: dock이 되면 "귀가 시간대만 켜기"가 "평소엔 dock에서 충전하며 대기"로 바뀔 수 있다 ([01-welcome 켜둘 시간](../90-human-todo/01-welcome-before-robot.md) 1번).
+- 켜둘 시간: dock이 되면 "귀가 시간대만 켜기"가 "평소엔 dock에서 충전하며 대기"로 바뀔 수 있다 ([01-welcome 켜둘 시간](../90-human-todo/01-welcome/01-before-robot.md) 1번).
 - 행동 흐름: 자동 도킹도 Welcome처럼 autod 상태로 넣을 가능성이 높다. 손 도킹 결과를 본 뒤 제안한다.
 
 ## 근거

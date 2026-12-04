@@ -24,7 +24,7 @@ tags: [welcome, human-todo, robot]
 
 > **대목적**: 녹음을 시작하기 전에, 계획이 기대는 전제(마이크 녹음, ToF, 먼 방에서 들림, 충전 중 동작)가 맞는지 확인하기 위함. 하나라도 틀리면 녹음 방법이나 이동 계획이 바뀐다.
 
-시작 전에: [로봇 오기 전 체크리스트](01-welcome-before-robot.md) 2번(가장 먼 방). 로봇, 충전한 배터리, 노트북(같은 Wi-Fi), 휴대폰 스톱워치가 필요하다.
+시작 전에: [로봇 오기 전 체크리스트](01-before-robot.md) 2번(가장 먼 방). 로봇, 충전한 배터리, 노트북(같은 Wi-Fi), 휴대폰 스톱워치가 필요하다.
 
 🔴 꼭 먼저 · 🟠 보통 · ⚪ 나중
 
@@ -118,12 +118,12 @@ scp microduck@<로봇 주소>:/var/tmp/mic_test.wav .
 play mic_test.wav
 ```
 
-작업 노트: [verify-mic-recording](../01-welcome/_graph/40-execution/tasks/verify-mic-recording.md)
+작업 노트: [verify-mic-recording](../../01-welcome/_graph/40-execution/tasks/verify-mic-recording.md)
 
 ### 2. ToF 센서가 동작하는지
 공식 사양에는 있지만 레포에 "대부분의 로봇에는 센서가 없다"는 문장도 있다. 없으면 지도와 장애물 피하기가 안 돼서 이동 계획이 바뀐다.
 
-작업 노트: [verify-tof-fitted](../01-welcome/_graph/40-execution/tasks/verify-tof-fitted.md)
+작업 노트: [verify-tof-fitted](../../01-welcome/_graph/40-execution/tasks/verify-tof-fitted.md)
 
 ### 3. 먼 방에서도 들리는지
 로봇은 일정 크기 이상의 소리만 AI에 넘긴다. 도어락과 종 **둘 다** 그 문턱을 넘어야 한다. 1번이 성공한 뒤에 한다.
@@ -136,10 +136,10 @@ mkdir -p microduck-data/raw/audible
 scp microduck@<로봇 주소>:/var/tmp/audible_*.wav microduck-data/raw/audible/
 ```
 
-작업 노트: [verify-doorlock-audible](../01-welcome/_graph/40-execution/tasks/verify-doorlock-audible.md)
+작업 노트: [verify-doorlock-audible](../../01-welcome/_graph/40-execution/tasks/verify-doorlock-audible.md)
 
 ### 4. 들어올 때 / 나갈 때 소리 녹음
-종은 양쪽 다 울리므로 들어옴 / 나감은 도어락 소리로만 구분된다. 이 녹음은 [녹음 체크리스트](03-welcome-record-door-sounds.md) 세션 B로도 쓴다.
+종은 양쪽 다 울리므로 들어옴 / 나감은 도어락 소리로만 구분된다. 이 녹음은 [녹음 체크리스트](03-record-door-sounds.md) 세션 B로도 쓴다.
 - 랩: 홀수 = 나감, 짝수 = 들어옴. 한 바퀴 사이에 10초 이상 쉰다.
 - 여는 방식(비밀번호, 지문, 카드)을 섞고 몇 번씩 썼는지 적는다.
 
@@ -151,20 +151,20 @@ mkdir -p microduck-data/raw/<날짜>_B
 scp microduck@<로봇 주소>:/var/tmp/<날짜>_B_living_stand.wav microduck-data/raw/<날짜>_B/
 ```
 
-작업 노트: [record-doorlock-in-out](../01-welcome/_graph/40-execution/tasks/record-doorlock-in-out.md)
+작업 노트: [record-doorlock-in-out](../../01-welcome/_graph/40-execution/tasks/record-doorlock-in-out.md)
 
 ### 5. 충전하면서 켜 둘 수 있는지
 걷기는 케이블이 닿는 거리 안에서만 한다. 케이블이 걸리적거리거나 걷기가 불안해지는지도 본다.
 
-작업 노트: [decide-operating-hours](../01-welcome/_graph/40-execution/tasks/decide-operating-hours.md)
+작업 노트: [decide-operating-hours](../../01-welcome/_graph/40-execution/tasks/decide-operating-hours.md)
 
 ### 6. 현관 단차 실험
 로봇 키가 25cm라 단차로 떨어지면 위험하다. 다른 손은 항상 로봇 바로 옆에 둔다. ToF가 바닥 끝을 알아채면 단차 가까이까지, 못 알아채면 단차에서 30cm쯤 떨어진 곳에 멈추게 한다.
 
-작업 노트: [test-tof-step-detection](../01-welcome/_graph/40-execution/tasks/test-tof-step-detection.md)
+작업 노트: [test-tof-step-detection](../../01-welcome/_graph/40-execution/tasks/test-tof-step-detection.md)
 
 ## 근거
-- [01-welcome 할 일 개요](../01-welcome/tasks.md)
-- [하드웨어 정리](../01-welcome/01-hardware.md)
-- [녹음 절차 (runbook)](../01-welcome/_graph/40-execution/runbooks/sound-data-recording.md)
-- [체크리스트 규칙](../00-system/conventions/checklist.md)
+- [01-welcome 할 일 개요](../../01-welcome/tasks.md)
+- [하드웨어 정리](../../01-welcome/01-hardware.md)
+- [녹음 절차 (runbook)](../../01-welcome/_graph/40-execution/runbooks/sound-data-recording.md)
+- [체크리스트 규칙](../../00-system/conventions/checklist.md)

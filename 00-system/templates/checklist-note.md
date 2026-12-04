@@ -45,11 +45,11 @@ tags: []
 ### 1. <항목>
 <명령어, 주의할 점, 후보 표>
 
-작업 노트: [slug](../NN-goal/_graph/40-execution/tasks/slug.md)
+작업 노트: [slug](../../NN-goal/_graph/40-execution/tasks/slug.md)
 
 ### 2. <항목>
 
-작업 노트: [slug](../NN-goal/_graph/40-execution/tasks/slug.md)
+작업 노트: [slug](../../NN-goal/_graph/40-execution/tasks/slug.md)
 
 ## 근거
 - 

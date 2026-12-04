@@ -9,7 +9,7 @@ priority: p2
 blocked_by: [robot-delivery]
 due:
 owner: human
-checklist: ["[[90-human-todo/02-welcome-robot-arrival-checks]]"]
+checklist: ["[[90-human-todo/01-welcome/02-robot-arrival-checks]]"]
 tags: [audio, door-detect]
 ---
 

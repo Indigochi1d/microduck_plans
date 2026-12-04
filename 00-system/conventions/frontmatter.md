@@ -42,7 +42,7 @@ tags: []
 | task | `task-` | `40-execution/tasks/` | 할 일 하나 |
 | runbook | `rb-` | `40-execution/runbooks/` | 재현 가능한 실행 절차 |
 | view | `view-` | 목표 디렉토리 최상위 (`_graph` 밖), `90-human-todo/README.md` | 사람이 읽는 문서. `_graph` 노트의 뷰 |
-| checklist | `todo-` | `90-human-todo/` | 사람이 할 일 체크리스트. 대목적 하나에 하나. 규칙: [[00-system/conventions/checklist]] |
+| checklist | `todo-` | `90-human-todo/NN-<goal>/` | 사람이 할 일 체크리스트. 대목적 하나에 하나. 규칙: [[00-system/conventions/checklist]] |
 
 ## kind별 추가 필드
 

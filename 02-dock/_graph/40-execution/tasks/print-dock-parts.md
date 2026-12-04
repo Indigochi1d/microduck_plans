@@ -9,7 +9,7 @@ priority: p2
 blocked_by: [choose-dock-print-method]
 due:
 owner: human
-checklist: ["[[90-human-todo/04-dock-print-and-build]]"]
+checklist: ["[[90-human-todo/02-dock/01-print-and-build]]"]
 tags: [dock]
 ---
 

@@ -46,7 +46,7 @@ tags: [welcome, human-todo]
 - [ ] 에이전트에게 "집 구조 적었어"라고 말하고, 도착 시간 기준 N초 정하기
 
 ### 3. 설계 결정 6개 확정하기 🟠
-- [ ] [decisions.md](../01-welcome/decisions.md)를 열어 6개를 읽기
+- [ ] [decisions.md](../../01-welcome/decisions.md)를 열어 6개를 읽기
 - [ ] 결정마다 확정 / 바꿈 / 취소 정하기
 - [ ] 에이전트에게 말하거나 decisions.md 상태를 직접 고치기 (→ 방법 3)
 
@@ -92,24 +92,24 @@ tags: [welcome, human-todo]
 
 ### 1. 켜둘 시간 정하기
 - 공식 Charger pack($39)에 듀얼 충전기와 배터리 2개가 들어 있다. 바꿔 끼우면 켜 두는 시간을 늘릴 수 있다.
-- 충전 dock을 만들 계획이 따로 있다 → [dock 출력·조립 체크리스트](04-dock-print-and-build.md). dock이 되면 평소엔 dock에서 충전하며 대기할 수도 있다. 예비 배터리는 dock이 될 때까지의 대안이다.
-- 충전하면서 켜 둘 수 있는지는 로봇이 와야 안다 → [로봇 도착 체크리스트](02-welcome-robot-arrival-checks.md) 5번. 결과에 따라 시간대를 다시 정한다.
+- 충전 dock을 만들 계획이 따로 있다 → [dock 출력·조립 체크리스트](../02-dock/01-print-and-build.md). dock이 되면 평소엔 dock에서 충전하며 대기할 수도 있다. 예비 배터리는 dock이 될 때까지의 대안이다.
+- 충전하면서 켜 둘 수 있는지는 로봇이 와야 안다 → [로봇 도착 체크리스트](02-robot-arrival-checks.md) 5번. 결과에 따라 시간대를 다시 정한다.
 
-작업 노트: [decide-operating-hours](../01-welcome/_graph/40-execution/tasks/decide-operating-hours.md)
+작업 노트: [decide-operating-hours](../../01-welcome/_graph/40-execution/tasks/decide-operating-hours.md)
 
 ### 2. 집 구조와 현관 재기
 - "현관 앞 멈출 자리"는 단차 끝에서 30cm쯤 안쪽으로 잡고 잰다. 정확한 자리는 로봇 도착 후 단차 실험으로 정한다.
 - 가장 먼 방은 로봇이 돌아다닐 수 있는 곳 중 현관에서 소리가 가장 작게 들릴 곳이다. 로봇이 오면 거기서도 소리가 들리는지 시험한다.
 - N초는 거리를 보고 에이전트가 제안한다. 동의하면 결과 표에 적는다.
 
-작업 노트: [survey-home-layout](../01-welcome/_graph/40-execution/tasks/survey-home-layout.md)
+작업 노트: [survey-home-layout](../../01-welcome/_graph/40-execution/tasks/survey-home-layout.md)
 
 ### 3. 설계 결정 확정하기
 - 에이전트에게 말하는 예: "1, 2, 4, 5, 6 확정. 3은 질문 있어"
 - 직접 고칠 때: decisions.md 표의 상태를 🟢 확정 또는 ⚪ 취소로 바꾼다. 다음 세션에 에이전트가 반영한다.
 - 1~3번은 녹음 방식에 영향을 주므로 로봇이 오기 전에 정하는 게 좋다.
 
-결정 노트: [결정 폴더](../01-welcome/_graph/40-execution/decisions/)
+결정 노트: [결정 폴더](../../01-welcome/_graph/40-execution/decisions/)
 
 ### 4. 반기기 동작 고르기
 
@@ -124,7 +124,7 @@ tags: [welcome, human-todo]
 
 예시: 고개 들기 → 꽥꽥 → 짧은 춤 → 현관 쪽 바라보며 기다리기. 실제 모습은 로봇이나 시뮬레이터에서 보고 나중에 최종 확정한다.
 
-작업 노트: [choose-greeting-motions](../01-welcome/_graph/40-execution/tasks/choose-greeting-motions.md)
+작업 노트: [choose-greeting-motions](../../01-welcome/_graph/40-execution/tasks/choose-greeting-motions.md)
 
 ### 5. 끼어들기 규칙 정하기
 
@@ -135,9 +135,9 @@ tags: [welcome, human-todo]
 | 공놀이 중 (BallPlay) | 끊고 간다 / 계속한다 |
 | 쿨다운 | 제안: 1~2분 |
 
-작업 노트: [decide-welcome-interrupt-rules](../01-welcome/_graph/40-execution/tasks/decide-welcome-interrupt-rules.md)
+작업 노트: [decide-welcome-interrupt-rules](../../01-welcome/_graph/40-execution/tasks/decide-welcome-interrupt-rules.md)
 
 ## 근거
-- [01-welcome 할 일 개요](../01-welcome/tasks.md)
-- [상태 보드](../01-welcome/_graph/index.md)
-- [체크리스트 규칙](../00-system/conventions/checklist.md)
+- [01-welcome 할 일 개요](../../01-welcome/tasks.md)
+- [상태 보드](../../01-welcome/_graph/index.md)
+- [체크리스트 규칙](../../00-system/conventions/checklist.md)

@@ -28,20 +28,20 @@ microduck-playground의 MicroDock v3를 3D 프린터로 만들어 충전 거치�
 ### 열린 작업
 | 작업 | 우선순위 | owner | 막힌 이유 | 체크리스트 항목 |
 |------|----------|-------|-----------|-----------------|
-| [[02-dock/_graph/40-execution/tasks/verify-usbc-onboard-charging]] | p1 | human | 실제 충전 확인은 로봇 필요 | [[90-human-todo/04-dock-print-and-build]] 1, [[90-human-todo/05-dock-robot-hand-test]] 1 |
-| [[02-dock/_graph/40-execution/tasks/choose-dock-print-method]] | p1 | human | 없음 | [[90-human-todo/04-dock-print-and-build]] 2 |
-| [[02-dock/_graph/40-execution/tasks/buy-dock-parts]] | p1 | human | 없음 | [[90-human-todo/04-dock-print-and-build]] 4, 5 |
-| [[02-dock/_graph/40-execution/tasks/print-dock-parts]] | p2 | human | 출력 방법 | [[90-human-todo/04-dock-print-and-build]] 3, 5, 6 |
-| [[02-dock/_graph/40-execution/tasks/assemble-dock]] | p2 | human | 출력, 부품 | [[90-human-todo/04-dock-print-and-build]] 7, 8 |
-| [[02-dock/_graph/40-execution/tasks/measure-robot-usb-port]] | p2 | human | 로봇 배송 | [[90-human-todo/05-dock-robot-hand-test]] 2 |
-| [[02-dock/_graph/40-execution/tasks/hand-dock-test]] | p2 | human | 조립, 포트, USB-C 충전 | [[90-human-todo/05-dock-robot-hand-test]] 3, 4 |
-| [[02-dock/_graph/40-execution/tasks/plan-autodock-integration]] | p3 | agent | 손 도킹 결과 | [[90-human-todo/05-dock-robot-hand-test]] 5 |
+| [[02-dock/_graph/40-execution/tasks/verify-usbc-onboard-charging]] | p1 | human | 실제 충전 확인은 로봇 필요 | [[90-human-todo/02-dock/01-print-and-build]] 1, [[90-human-todo/02-dock/02-robot-hand-test]] 1 |
+| [[02-dock/_graph/40-execution/tasks/choose-dock-print-method]] | p1 | human | 없음 | [[90-human-todo/02-dock/01-print-and-build]] 2 |
+| [[02-dock/_graph/40-execution/tasks/buy-dock-parts]] | p1 | human | 없음 | [[90-human-todo/02-dock/01-print-and-build]] 4, 5 |
+| [[02-dock/_graph/40-execution/tasks/print-dock-parts]] | p2 | human | 출력 방법 | [[90-human-todo/02-dock/01-print-and-build]] 3, 5, 6 |
+| [[02-dock/_graph/40-execution/tasks/assemble-dock]] | p2 | human | 출력, 부품 | [[90-human-todo/02-dock/01-print-and-build]] 7, 8 |
+| [[02-dock/_graph/40-execution/tasks/measure-robot-usb-port]] | p2 | human | 로봇 배송 | [[90-human-todo/02-dock/02-robot-hand-test]] 2 |
+| [[02-dock/_graph/40-execution/tasks/hand-dock-test]] | p2 | human | 조립, 포트, USB-C 충전 | [[90-human-todo/02-dock/02-robot-hand-test]] 3, 4 |
+| [[02-dock/_graph/40-execution/tasks/plan-autodock-integration]] | p3 | agent | 손 도킹 결과 | [[90-human-todo/02-dock/02-robot-hand-test]] 5 |
 
 ### 사람용 체크리스트
 | 체크리스트 | 진행 |
 |------------|------|
-| [[90-human-todo/04-dock-print-and-build]] | 항목 0/8, 행동 0/41 |
-| [[90-human-todo/05-dock-robot-hand-test]] | 항목 0/5, 행동 0/21 |
+| [[90-human-todo/02-dock/01-print-and-build]] | 항목 0/8, 행동 0/41 |
+| [[90-human-todo/02-dock/02-robot-hand-test]] | 항목 0/5, 행동 0/21 |
 
 ## Core Notes
 

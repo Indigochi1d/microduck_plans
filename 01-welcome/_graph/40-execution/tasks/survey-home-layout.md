@@ -9,7 +9,7 @@ priority: p2
 blocked_by: []
 due:
 owner: human
-checklist: ["[[90-human-todo/01-welcome-before-robot]]"]
+checklist: ["[[90-human-todo/01-welcome/01-before-robot]]"]
 tags: [home, navigation]
 ---
 

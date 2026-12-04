@@ -9,7 +9,7 @@ tags: [dock, 3d-print]
 
 # 출력, 구매, 조립
 
-실제로 할 행동과 체크는 [dock 출력·조립 체크리스트](../90-human-todo/04-dock-print-and-build.md)에 있다. 이 문서는 전체 그림과 이유를 설명한다.
+실제로 할 행동과 체크는 [dock 출력·조립 체크리스트](../90-human-todo/02-dock/01-print-and-build.md)에 있다. 이 문서는 전체 그림과 이유를 설명한다.
 
 ## 한눈에
 

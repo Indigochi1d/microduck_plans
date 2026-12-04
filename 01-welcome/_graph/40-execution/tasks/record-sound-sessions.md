@@ -9,7 +9,7 @@ priority: p2
 blocked_by: [robot-delivery, verify-mic-recording, verify-doorlock-audible]
 due:
 owner: human
-checklist: ["[[90-human-todo/03-welcome-record-door-sounds]]"]
+checklist: ["[[90-human-todo/01-welcome/03-record-door-sounds]]"]
 tags: [audio, dataset]
 ---
 

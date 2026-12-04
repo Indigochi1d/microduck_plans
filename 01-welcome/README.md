@@ -19,7 +19,7 @@ tags: [welcome]
 - 공식 레포, 웹, 프레스킷으로 하드웨어와 기존 기능을 확인했다 → [01-hardware.md](01-hardware.md)
 - 우리 집 현관은 **도어락 기계음 → 문 종 딸랑딸랑** 순서로 소리가 난다. 이 순서를 출입 신호로 쓰도록 계획을 바꿨다.
 - 설계 결정 6개가 **제안** 상태로 내 확정을 기다린다 → [decisions.md](decisions.md)
-- **내가 할 일은 [`90-human-todo/`](../90-human-todo/README.md) 체크리스트에 있다.** 지금 할 수 있는 건 [로봇 오기 전 체크리스트](../90-human-todo/01-welcome-before-robot.md) 5개.
+- **내가 할 일은 [`90-human-todo/`](../90-human-todo/README.md) 체크리스트에 있다.** 지금 할 수 있는 건 [로봇 오기 전 체크리스트](../90-human-todo/01-welcome/01-before-robot.md) 5개.
 
 ## 한 줄 요약
 

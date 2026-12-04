@@ -21,7 +21,7 @@ tags: [welcome, audio, training]
 
 **반드시 로봇 마이크로 녹음한다.** 휴대폰으로 녹음하면 마이크, 높이(25cm), 모터 소음이 달라서 로봇에서 성능이 떨어진다.
 
-**실제로 할 일은 [녹음 체크리스트](../90-human-todo/03-welcome-record-door-sounds.md)에 단계별로 있다.** 여기서는 왜 그렇게 하는지만 적는다.
+**실제로 할 일은 [녹음 체크리스트](../90-human-todo/01-welcome/03-record-door-sounds.md)에 단계별로 있다.** 여기서는 왜 그렇게 하는지만 적는다.
 
 - 한 번 출입하면 도어락 소리와 종소리가 **함께** 녹음된다. 그래서 횟수는 "문이 열린 횟수"로 센다.
 - 혼자서도 할 수 있게, 세션 전체를 한 파일로 길게(25분) 녹음하고 문을 열 때마다 휴대폰 스톱워치 랩을 누른다. 두 사람이면 한 번에 8초씩 녹음해도 된다 (도어락부터 종이 멎을 때까지 들어가야 해서 8초).
@@ -136,7 +136,7 @@ sox val_session.wav -t raw -r 16000 -e signed -b 16 -c 1 - \
 4. 다시 학습 → ⑤ → 기존 모델보다 나을 때만 바꾼다.
 
 ## 근거
-- [녹음 체크리스트 (내가 할 일)](../90-human-todo/03-welcome-record-door-sounds.md)
+- [녹음 체크리스트 (내가 할 일)](../90-human-todo/01-welcome/03-record-door-sounds.md)
 - [녹음 절차 (runbook)](_graph/40-execution/runbooks/sound-data-recording.md)
 - [학습·평가 절차 (runbook)](_graph/40-execution/runbooks/sound-model-training.md)
 - [pet-detect 분석](_graph/20-workbench/literature/pet-detect-pipeline.md)

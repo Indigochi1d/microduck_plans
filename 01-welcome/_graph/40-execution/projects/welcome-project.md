@@ -61,8 +61,8 @@ tags: [welcome, project, hub]
 
 | 단계 | 내용 | 관련 노트 |
 |------|------|-----------|
-| 0 | 로봇 받으면 확인: 마이크 녹음 (robotd가 도는 중에도), ToF 탑재, 먼 방에서 도어락과 종이 게이트를 넘는지, 충전 중 동작 | [[90-human-todo/02-welcome-robot-arrival-checks]] |
-| 1 | 녹음: 출입 들어옴 60 / 나감 20회(최소), 생활 소음 2시간, 헷갈리는 소리 | [[90-human-todo/03-welcome-record-door-sounds]], [[01-welcome/_graph/40-execution/runbooks/sound-data-recording]] | [[01-welcome/_graph/40-execution/runbooks/sound-data-recording]] |
+| 0 | 로봇 받으면 확인: 마이크 녹음 (robotd가 도는 중에도), ToF 탑재, 먼 방에서 도어락과 종이 게이트를 넘는지, 충전 중 동작 | [[90-human-todo/01-welcome/02-robot-arrival-checks]] |
+| 1 | 녹음: 출입 들어옴 60 / 나감 20회(최소), 생활 소음 2시간, 헷갈리는 소리 | [[90-human-todo/01-welcome/03-record-door-sounds]], [[01-welcome/_graph/40-execution/runbooks/sound-data-recording]] | [[01-welcome/_graph/40-execution/runbooks/sound-data-recording]] |
 | 2 | door-detect v1 학습 (3클래스), 순서 규칙과 T 결정, 로봇에서 실시간 확률 확인 | [[01-welcome/_graph/40-execution/runbooks/sound-model-training]] |
 | 3 | 반응만 먼저: 감지되면 제자리에서 고개 들고 꽥 (이동 없음) | [[01-welcome/_graph/40-execution/projects/behavior-flow-design]] |
 | 4 | 자율 모드로 집 지도 만들기, 현관 지점 저장 | [[01-welcome/_graph/40-execution/projects/go-to-door-design]] |
@@ -92,5 +92,5 @@ tags: [welcome, project, hub]
 - `map.grid` 기반 현관 지점 저장과 경로 따라가기
 
 ## Next Actions
-- 사람이 할 일: [[90-human-todo/01-welcome-before-robot]] → [[90-human-todo/02-welcome-robot-arrival-checks]] → [[90-human-todo/03-welcome-record-door-sounds]]
+- 사람이 할 일: [[90-human-todo/01-welcome/01-before-robot]] → [[90-human-todo/01-welcome/02-robot-arrival-checks]] → [[90-human-todo/01-welcome/03-record-door-sounds]]
 - 에이전트: 체크리스트 결과가 들어오면 반영, 녹음이 끝나 갈 때 학습 단계 체크리스트 만들기
