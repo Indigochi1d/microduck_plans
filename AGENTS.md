@@ -20,6 +20,7 @@ tags: [system, rules]
 
 ```
 microduck_plans/
+  README.md               저장소 소개 (무엇을 위한 곳, 구성)
   AGENTS.md               이 규칙
   00-system/              _graph의 frontmatter 규칙, 상태 규칙, 템플릿
   NN-<goal>/              학습 목표 하나 (예: 01-welcome). NN은 01~89
@@ -53,7 +54,7 @@ microduck_plans/
 - wikilink는 저장소 루트 기준 경로를 쓴다. 예: `[[01-welcome/_graph/40-execution/projects/welcome-project]]`
 
 ### 사람용 체크리스트 층 (`90-human-todo/`)
-- 대목적 하나에 체크리스트 하나. 항목마다 `- [ ] 완료` 한 줄, 정확한 **할 일**, **완료 기준**, **결과 적는 곳**을 둔다.
+- 주제 → 대목적 → 체크리스트(항목마다 세부 행동 체크박스) → 결과 표 → 세부 방법 순서. 체크박스는 체크리스트에만 둔다.
 - 사람이 하는 작업 노트(`owner: human`)는 반드시 체크리스트 항목 하나 이상과 짝을 이룬다.
 - 규칙: [[00-system/conventions/checklist]]
 
@@ -66,7 +67,7 @@ microduck_plans/
 3. 결정이나 작업 상태가 바뀌면 `_graph/index.md` 상태 보드와 `decisions.md` 또는 `tasks.md`를 함께 고친다.
 4. 사용자가 사람용 문서를 직접 고쳤으면, 그 내용을 `_graph`에 거꾸로 반영한다.
 
-5. **세션을 시작하면 먼저 `90-human-todo/`를 읽는다.** 새로 체크된 `완료`와 채워진 결과 칸을 짝지은 작업 노트에 반영하고, 상태 보드, `tasks.md`, 체크리스트 `progress`를 고친다 ([[00-system/conventions/checklist]] "에이전트 동기화 절차").
+5. **세션을 시작하면 먼저 `90-human-todo/`를 읽는다.** 새로 체크된 행동과 결과 표를 짝지은 작업 노트에 반영하고, 상태 보드, `tasks.md`, 체크리스트 `progress`를 고친다 ([[00-system/conventions/checklist]] "에이전트 동기화 절차").
 6. 사람에게 새 일이 생기면 작업 노트(`owner: human`)를 만들고 체크리스트 항목을 함께 만든다. 목표 디렉토리의 `tasks.md`에는 체크박스를 두지 않고 체크리스트로 링크한다.
 
 두 층이 서로 다르면 `_graph`를 기준으로 맞추되, 사용자가 직접 고친 사람용 문서가 더 최신이면 그쪽을 따른다.

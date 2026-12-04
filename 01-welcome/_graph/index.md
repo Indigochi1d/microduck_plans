@@ -48,9 +48,9 @@ tags: [welcome, moc]
 ### 사람용 체크리스트
 | 체크리스트 | 진행 |
 |------------|------|
-| [[90-human-todo/01-welcome-before-robot]] | 0/5 |
-| [[90-human-todo/02-welcome-robot-arrival-checks]] | 0/6 |
-| [[90-human-todo/03-welcome-record-door-sounds]] | 0/6 |
+| [[90-human-todo/01-welcome-before-robot]] | 항목 0/5, 행동 0/22 |
+| [[90-human-todo/02-welcome-robot-arrival-checks]] | 항목 0/7, 행동 0/34 |
+| [[90-human-todo/03-welcome-record-door-sounds]] | 항목 0/7, 행동 0/31 |
 
 ## Core Notes
 

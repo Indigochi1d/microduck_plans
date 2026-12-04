@@ -55,7 +55,7 @@ tags: []
 | project | `goal`, `component` (구성 요소 설계일 때) |
 | decision | `decision_status: proposed \| accepted \| superseded \| rejected`, `goal` |
 | task | `goal`, `priority: p1 \| p2 \| p3`, `blocked_by: []`, `due`, `owner: human \| agent`, `checklist: []` (owner가 human이면 필수) |
-| checklist | `goal`, `objective`, `when`, `depends_on: []`, `progress: 완료/전체`, `tasks: []` |
+| checklist | `goal`, `objective`, `when`, `depends_on: []`, `progress: 끝난 항목/전체`, `steps: 체크된 행동/전체`, `tasks: []` |
 | runbook | `goal` |
 
 `goal`은 목표 디렉토리 이름이다. 예: `01-welcome`
@@ -69,7 +69,7 @@ tags: []
 | permanent | `## Related` 또는 `## MOC` |
 | project, decision, task, runbook | `## Related` (관련 지식이나 프로젝트 최소 1개) |
 | view | `## 근거` (이 문서가 근거로 삼는 `_graph` 노트) |
-| checklist | `## 대목적`, 항목마다 `- [ ] 완료` 한 줄, `## 근거` |
+| checklist | 대목적 인용, `## 체크리스트` (항목 `###` + 세부 행동 체크박스), `## 결과`, `## 세부 방법`, `## 근거` |
 
 - 노트는 고립 상태로 두지 않는다. 만들 때부터 최소 1개의 다른 노트와 연결한다.
 - `updated`는 내용이 실제로 바뀔 때만 갱신한다.

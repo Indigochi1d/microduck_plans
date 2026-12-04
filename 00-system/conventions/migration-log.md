@@ -63,3 +63,15 @@ tags: [system, migration]
 |------|------|
 | `decisions/doorlock-sound-as-primary-signal.md` | `decisions/doorlock-then-bell-entry-signal.md` |
 | `decisions/binary-door-model-first.md` | `decisions/three-class-door-model.md` |
+
+## 2026-12-04 (2차): 체크리스트를 세부 행동 단위로 재구성
+
+이유: 항목마다 "왜 / 할 일 / 완료 기준 / 결과"가 이어져 길고 읽기 힘들었다. 사용자가 "주제 → 대목적 → 체크리스트 모음 → 세부 섹션" 구조와 세부 행동 단위 체크를 골랐다.
+
+| 변경 | 내용 |
+|------|------|
+| 문서 구조 | 주제 → 대목적 인용 → `## 체크리스트`(항목 `###` + 세부 행동 체크박스) → `## 결과` 표 → `## 세부 방법` |
+| 상태 판정 | 항목 아래 행동이 모두 체크되면 항목 끝. `- [ ] 완료` 한 줄 규칙은 없앰 |
+| frontmatter | `steps: 체크된 행동/전체` 추가 |
+| 02 체크리스트 | 접속 준비를 항목 0으로 분리 (항목 6 → 7개) |
+| 03 체크리스트 | 검증 세션 정하기를 항목 7 "마무리"로 분리 (항목 6 → 7개) |

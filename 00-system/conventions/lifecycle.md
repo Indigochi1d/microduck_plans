@@ -36,7 +36,7 @@ decision           active + proposed ──(사용자 확정)──▶ active + 
                    accepted ──(새 결정으로 대체)──▶ archived + superseded
                    proposed ──(채택 안 함)──▶ archived + rejected
 task               active ──(Done Criteria 충족)──▶ closed
-checklist          active ──(모든 항목 `완료` 체크)──▶ closed
+checklist          active ──(모든 행동 체크)──▶ closed
 runbook            active ──(절차가 바뀌어 새 runbook으로 대체)──▶ archived
 ```
 
