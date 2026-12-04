@@ -3,7 +3,7 @@ id: sys-20261130-migration-log
 kind: source
 status: evergreen
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-04
 tags: [system, migration]
 ---
 
@@ -41,3 +41,25 @@ tags: [system, migration]
 | `40-execution/assets/fig1-welcome-flow.png` | `01-welcome/figs/fig1-welcome-flow.png` |
 | 새 사람용 문서 | `README.md`, `01-hardware.md` ~ `06-behavior-flow.md`, `decisions.md`, `tasks.md` (`kind: view`) |
 | 규칙 | `AGENTS.md`에 두 층 구조와 동기화 규칙 추가, frontmatter에 `kind: view` 추가 |
+
+## 2026-12-04: 사람용 체크리스트 층(`90-human-todo/`) 추가
+
+이유: 사용자가 직접 해야 할 일을 대목적별로 모아 보고 체크하고 싶어 했다. 에이전트는 그 체크 상태를 읽고 일을 이어가야 한다.
+
+| 변경 | 내용 |
+|------|------|
+| 새 디렉토리 | `90-human-todo/` (번호 구간: `00` 시스템, `01`~`89` 목표, `90`~`99` 목표를 가로지르는 사람용 모음) |
+| 새 kind | `checklist` (`todo-` 접두사). 규칙 [[00-system/conventions/checklist]], 템플릿 [[00-system/templates/checklist-note]] |
+| task 필드 | `owner: human \| agent`, `checklist: []` 추가. 01-welcome 작업 노트 10개에 채움 |
+| 상태 원본 | 사람 작업의 진행 상태는 체크리스트가 원본, 작업 정의는 `_graph`가 원본 |
+| 01-welcome `tasks.md` | 사람 작업 체크박스를 없애고 체크리스트 링크로 바꿈 (체크 상태가 두 군데 생기지 않게) |
+| 01-welcome `05-greeting.md` | "고를 것" 체크박스를 체크리스트로 옮김 |
+
+## 2026-12-04: 01-welcome 결정 노트 이름 변경
+
+종소리 신호를 반영하면서 내용이 바뀌어 이름이 맞지 않게 되었다. 둘 다 `proposed`라 새 노트로 대체하지 않고 이름과 내용을 바꿨다.
+
+| 이전 | 이후 |
+|------|------|
+| `decisions/doorlock-sound-as-primary-signal.md` | `decisions/doorlock-then-bell-entry-signal.md` |
+| `decisions/binary-door-model-first.md` | `decisions/three-class-door-model.md` |

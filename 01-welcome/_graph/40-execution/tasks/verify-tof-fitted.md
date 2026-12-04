@@ -8,6 +8,8 @@ goal: 01-welcome
 priority: p1
 blocked_by: [robot-delivery]
 due:
+owner: human
+checklist: ["[[90-human-todo/02-welcome-robot-arrival-checks]]"]
 tags: [hardware, tof]
 ---
 

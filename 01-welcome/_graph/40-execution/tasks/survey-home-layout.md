@@ -3,11 +3,13 @@ id: task-20261130-survey-home-layout
 kind: task
 status: active
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-04
 goal: 01-welcome
 priority: p2
 blocked_by: []
 due:
+owner: human
+checklist: ["[[90-human-todo/01-welcome-before-robot]]"]
 tags: [home, navigation]
 ---
 
@@ -26,7 +28,8 @@ tags: [home, navigation]
 - [ ] 현관 단차 높이
 - [ ] 중간 장애물 (의자, 매트, 신발 등)
 - [ ] 중문 유무
-- [ ] 도어락 종류 (비밀번호, 지문, 카드)와 소리 종류
+- [ ] 도어락 열기 방식 (비밀번호, 지문, 카드, 열쇠)과 가족별로 쓰는 방식
+- [ ] 문 종의 위치와 종류, 문을 열 때마다 울리는지
 - [ ] 도착 시간 기준 N 결정
 
 ## Blockers

@@ -3,14 +3,14 @@ id: lit-20261130-pet-detect-pipeline
 kind: literature
 status: distilled
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-04
 tags: [pet-detect, audio, classifier, training]
 claims:
   - pet-detect는 현관 소리 분류기의 템플릿으로 거의 그대로 쓸 수 있다.
   - 런타임이 probs[1]만 읽으므로 2클래스 모델은 모델 파일 교체만으로 돌아간다.
   - 학습 레시피는 지속형 소리용이라 짧은 이벤트 소리에는 4가지를 바꿔야 한다.
 questions:
-  - 먼 방의 도어락 소리가 SoundSentry 문턱(바닥 소음 3배)을 넘는가?
+  - 먼 방의 도어락 소리와 종소리가 SoundSentry 문턱(바닥 소음 3배)을 넘는가?
 ---
 
 # pet-detect 파이프라인 (해석)
@@ -45,7 +45,8 @@ pet-detect는 머리를 쓰다듬는 소리를 감지하는 레포의 기존 분
 
 ### 그대로 쓸 수 있는 것
 - 특징 추출, 모델 구조, ONNX 내보내기, 런타임 감지 코드, SoundSentry 게이트
-- 런타임이 `probs[1]`만 읽으므로 **"현관 소리 vs 그 외" 2클래스 모델은 모델 파일과 임계값만 바꿔서** 돌릴 수 있다. → [[01-welcome/_graph/40-execution/decisions/binary-door-model-first]]
+- 런타임이 `probs[1]`만 읽으므로 **"현관 소리 vs 그 외" 2클래스 모델은 모델 파일과 임계값만 바꿔서** 돌릴 수 있다. → [[01-welcome/_graph/40-execution/decisions/three-class-door-model]]
+  - 2026-12-04: 출입 신호가 "도어락 → 종" 순서가 되어, 런타임을 조금 고치고 3클래스 + 순서 규칙으로 가는 쪽으로 다시 제안했다.
 - 모델이 작아서 GPU 없이 노트북 CPU로 학습할 수 있다.
 
 ### 짧은 이벤트 소리에 맞게 바꿔야 하는 것

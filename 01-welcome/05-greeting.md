@@ -3,7 +3,7 @@ id: view-20261130-welcome-greeting
 kind: view
 status: active
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-04
 tags: [welcome, greeting]
 ---
 
@@ -25,12 +25,14 @@ autod에는 표현 동작이 이미 있다. 넘어질 위험도 검증되어 있
 
 ## 고를 것 (내 취향)
 
-- [ ] 고개 들어 올려다보기
-- [ ] Quack burst
-- [ ] Dance (짧게)
-- [ ] Ruffle
-- [ ] 제자리 빙글 돌기
-- [ ] 들어온 사람 따라 몇 걸음 걷기 (카메라로 사람 감지가 필요해서 나중에)
+고르기는 [로봇 오기 전 체크리스트](../90-human-todo/01-welcome-before-robot.md) 4번에서 한다. 후보:
+
+- 고개 들어 올려다보기
+- Quack burst
+- Dance (짧게)
+- Ruffle
+- 제자리 빙글 돌기
+- 들어온 사람 따라 몇 걸음 걷기 (카메라로 사람 감지가 필요해서 나중에)
 
 ## 더 하고 싶으면
 

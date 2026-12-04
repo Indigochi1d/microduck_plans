@@ -3,7 +3,7 @@ id: prj-20261130-behavior-flow-design
 kind: project
 status: active
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-04
 goal: 01-welcome
 component: behavior-flow
 tags: [autod, state-machine, design]
@@ -31,7 +31,7 @@ tags: [autod, state-machine, design]
 ### 상태
 ```
    autod 평소 상태 (Chill, Wander, Nap ...)
-          │  door-detect: 들어오는 소리 (트리거 검사 통과)
+          │  door-detect: 도어락 → T초 안에 종 (순서 규칙, 트리거 검사 통과)
           ▼
      WelcomeAlert ── 고개 번쩍, 짧은 꽥 (약 1초)
           │  위치를 앎?
@@ -61,7 +61,8 @@ tags: [autod, state-machine, design]
 ### 트리거 검사
 - 쿨다운: 한 번 반긴 뒤 1~2분은 다시 반응하지 않음
 - 자기 소리 1.5초 무시 (autod 기존)
-- "나가는" 소리는 반응하지 않음 (배웅은 나중 과제)
+- "나가는" 소리는 반응하지 않음 (배웅은 나중 과제). 종은 나갈 때도 울리므로 들어옴 / 나감은 도어락 소리로 구분 ([[01-welcome/_graph/40-execution/tasks/record-doorlock-in-out]])
+- 도어락만 나거나 종만 나면 반응하지 않음 ([[01-welcome/_graph/30-knowledge/concepts/sound-sequence-confirms-event]])
 - 패드 사용 중이면 반응하지 않음 (autod 기존 양보 규칙)
 
 ### 예외 상황

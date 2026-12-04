@@ -8,6 +8,8 @@ goal: NN-goal
 priority: p2
 blocked_by: []
 due: 
+owner: human
+checklist: []
 tags: []
 ---
 

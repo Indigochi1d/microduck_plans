@@ -8,6 +8,8 @@ goal: 01-welcome
 priority: p1
 blocked_by: []
 due:
+owner: human
+checklist: ["[[90-human-todo/01-welcome-before-robot]]", "[[90-human-todo/02-welcome-robot-arrival-checks]]"]
 tags: [battery, operation]
 ---
 

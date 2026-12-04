@@ -8,6 +8,8 @@ goal: 01-welcome
 priority: p3
 blocked_by: []
 due:
+owner: human
+checklist: ["[[90-human-todo/01-welcome-before-robot]]"]
 tags: [greeting]
 ---
 

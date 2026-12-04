@@ -3,7 +3,7 @@ id: sys-20261130-frontmatter
 kind: source
 status: evergreen
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-04
 tags: [system, frontmatter]
 ---
 
@@ -18,7 +18,7 @@ tags: [system, frontmatter]
 ```yaml
 ---
 id: <prefix>-YYYYMMDD-<slug>
-kind: capture | source | literature | permanent | map | project | decision | task | runbook | view
+kind: capture | source | literature | permanent | map | project | decision | task | runbook | view | checklist
 status: raw | distilled | evergreen | active | closed | archived
 created: YYYY-MM-DD
 updated: YYYY-MM-DD
@@ -28,7 +28,7 @@ tags: []
 
 ## kind별 id 접두사와 위치
 
-위치는 `NN-<goal>/_graph/` 기준이다 (view 제외).
+위치는 `NN-<goal>/_graph/` 기준이다 (view, checklist 제외).
 
 | kind | 접두사 | 위치 | 용도 |
 |------|--------|------|------|
@@ -41,7 +41,8 @@ tags: []
 | decision | `dec-` | `40-execution/decisions/` | 설계 결정 하나 |
 | task | `task-` | `40-execution/tasks/` | 할 일 하나 |
 | runbook | `rb-` | `40-execution/runbooks/` | 재현 가능한 실행 절차 |
-| view | `view-` | 목표 디렉토리 최상위 (`_graph` 밖) | 사람이 읽는 문서. `_graph` 노트의 뷰 |
+| view | `view-` | 목표 디렉토리 최상위 (`_graph` 밖), `90-human-todo/README.md` | 사람이 읽는 문서. `_graph` 노트의 뷰 |
+| checklist | `todo-` | `90-human-todo/` | 사람이 할 일 체크리스트. 대목적 하나에 하나. 규칙: [[00-system/conventions/checklist]] |
 
 ## kind별 추가 필드
 
@@ -53,7 +54,8 @@ tags: []
 | permanent | `aliases: []`, `evidence: []` |
 | project | `goal`, `component` (구성 요소 설계일 때) |
 | decision | `decision_status: proposed \| accepted \| superseded \| rejected`, `goal` |
-| task | `goal`, `priority: p1 \| p2 \| p3`, `blocked_by: []`, `due` |
+| task | `goal`, `priority: p1 \| p2 \| p3`, `blocked_by: []`, `due`, `owner: human \| agent`, `checklist: []` (owner가 human이면 필수) |
+| checklist | `goal`, `objective`, `when`, `depends_on: []`, `progress: 완료/전체`, `tasks: []` |
 | runbook | `goal` |
 
 `goal`은 목표 디렉토리 이름이다. 예: `01-welcome`
@@ -67,6 +69,7 @@ tags: []
 | permanent | `## Related` 또는 `## MOC` |
 | project, decision, task, runbook | `## Related` (관련 지식이나 프로젝트 최소 1개) |
 | view | `## 근거` (이 문서가 근거로 삼는 `_graph` 노트) |
+| checklist | `## 대목적`, 항목마다 `- [ ] 완료` 한 줄, `## 근거` |
 
 - 노트는 고립 상태로 두지 않는다. 만들 때부터 최소 1개의 다른 노트와 연결한다.
 - `updated`는 내용이 실제로 바뀔 때만 갱신한다.
