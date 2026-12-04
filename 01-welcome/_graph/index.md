@@ -3,7 +3,7 @@ id: moc-20261130-welcome
 kind: map
 status: evergreen
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-04
 tags: [welcome, moc]
 ---
 
@@ -20,14 +20,14 @@ tags: [welcome, moc]
 ## 상태 보드 (2026-11-30)
 
 ### 열린 결정 (사용자 확정 필요)
-| 결정 | decision_status |
-|------|-----------------|
-| [[01-welcome/_graph/40-execution/decisions/reuse-pet-detect-for-door-detect]] | proposed |
-| [[01-welcome/_graph/40-execution/decisions/binary-door-model-first]] | proposed |
-| [[01-welcome/_graph/40-execution/decisions/doorlock-sound-as-primary-signal]] | proposed |
-| [[01-welcome/_graph/40-execution/decisions/welcome-as-autod-state]] | proposed |
-| [[01-welcome/_graph/40-execution/decisions/map-based-door-navigation]] | proposed |
-| [[01-welcome/_graph/40-execution/decisions/reuse-existing-greeting-motions]] | proposed |
+| 결정                                                                            | decision_status |
+| ----------------------------------------------------------------------------- | --------------- |
+| [[01-welcome/_graph/40-execution/decisions/reuse-pet-detect-for-door-detect]] | proposed        |
+| [[01-welcome/_graph/40-execution/decisions/binary-door-model-first]]          | proposed        |
+| [[01-welcome/_graph/40-execution/decisions/doorlock-sound-as-primary-signal]] | proposed        |
+| [[01-welcome/_graph/40-execution/decisions/welcome-as-autod-state]]           | proposed        |
+| [[01-welcome/_graph/40-execution/decisions/map-based-door-navigation]]        | proposed        |
+| [[01-welcome/_graph/40-execution/decisions/reuse-existing-greeting-motions]]  | proposed        |
 
 ### 열린 작업
 | 작업 | 우선순위 | 막힌 이유 |
@@ -48,6 +48,7 @@ tags: [welcome, moc]
 - [[01-welcome/_graph/10-lake/captures/2026-11-30-welcome-goal-request]]: 사용자 요청 원문
 - [[01-welcome/_graph/10-lake/sources/microduck-repo-2026-11-30]]: 공식 레포 스냅샷 (microduck `4024f6e`, microduck_rl `0daab16`)
 - [[01-welcome/_graph/10-lake/sources/microduck-retail-spec-web-2026-11-30]]: 판매 제품 사양 (웹)
+- [[01-welcome/_graph/10-lake/sources/microduck-press-kit-2026-12-04]]: Pollen 프레스킷 사양 (ToF 기본 사양 포함, 사거리 미확정)
 
 ### 해석 (20-workbench)
 - [[01-welcome/_graph/20-workbench/literature/microduck-hardware-spec]]: 하드웨어 사양과 출처끼리 다른 점

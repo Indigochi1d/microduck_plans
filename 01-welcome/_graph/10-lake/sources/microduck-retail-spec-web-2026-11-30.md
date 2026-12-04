@@ -15,7 +15,7 @@ tags: [microduck, hardware, retail, web]
 
 ## Summary
 - Pollen 제품 페이지와 CNX Software 기사에서 판매 제품 사양을 확인했다.
-- 두 출처 모두 전체 사양표는 없고, Pollen은 상세 사양을 프레스킷으로 넘긴다 (프레스킷은 보지 않음).
+- 두 출처 모두 전체 사양표는 없고, Pollen은 상세 사양을 프레스킷으로 넘긴다 (프레스킷은 이때 보지 않음. 2026-12-04에 확인: [[01-welcome/_graph/10-lake/sources/microduck-press-kit-2026-12-04]]).
 
 ## Raw Content
 
