@@ -92,6 +92,7 @@ tags: [welcome, human-todo]
 
 ### 1. 켜둘 시간 정하기
 - 공식 Charger pack($39)에 듀얼 충전기와 배터리 2개가 들어 있다. 바꿔 끼우면 켜 두는 시간을 늘릴 수 있다.
+- 충전 dock을 만들 계획이 따로 있다 → [dock 출력·조립 체크리스트](04-dock-print-and-build.md). dock이 되면 평소엔 dock에서 충전하며 대기할 수도 있다. 예비 배터리는 dock이 될 때까지의 대안이다.
 - 충전하면서 켜 둘 수 있는지는 로봇이 와야 안다 → [로봇 도착 체크리스트](02-welcome-robot-arrival-checks.md) 5번. 결과에 따라 시간대를 다시 정한다.
 
 작업 노트: [decide-operating-hours](../01-welcome/_graph/40-execution/tasks/decide-operating-hours.md)

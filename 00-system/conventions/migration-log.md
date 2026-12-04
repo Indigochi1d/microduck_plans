@@ -75,3 +75,14 @@ tags: [system, migration]
 | frontmatter | `steps: 체크된 행동/전체` 추가 |
 | 02 체크리스트 | 접속 준비를 항목 0으로 분리 (항목 6 → 7개) |
 | 03 체크리스트 | 검증 세션 정하기를 항목 7 "마무리"로 분리 (항목 6 → 7개) |
+
+## 2026-12-04 (3차): 학습 목표 02-dock 추가
+
+이유: 사용자가 microduck-playground의 MicroDock v3(3D 프린트 충전 dock)를 출력해서 쓰고 싶어 했다. 01-welcome과 목적(충전, 자동 도킹)이 달라 별도 목표로 만들었다.
+
+| 변경 | 내용 |
+|------|------|
+| 새 디렉토리 | `02-dock/` (사람용 문서 + `_graph/`, 01-welcome과 같은 구조). 그림은 레포 렌더를 커밋 고정 URL로 링크하고 PNG는 복사하지 않음 |
+| 새 체크리스트 | `90-human-todo/04-dock-print-and-build.md`, `05-dock-robot-hand-test.md` |
+| 연결 | 01-welcome `decide-operating-hours`와 체크리스트 01 방법 1에 dock 링크 추가 |
+

@@ -26,8 +26,12 @@ tags: [human-todo]
 | 01 | [로봇 오기 전에 정해 둘 것](01-welcome-before-robot.md) | 01-welcome | 지금 | 0/5 | 0/22 |
 | 02 | [로봇 받으면 먼저 확인할 것](02-welcome-robot-arrival-checks.md) | 01-welcome | 로봇 도착 후 | 0/7 | 0/34 |
 | 03 | [현관 소리 녹음하기](03-welcome-record-door-sounds.md) | 01-welcome | 02의 1·3번 후 | 0/7 | 0/31 |
+| 04 | [충전 dock 출력하고 조립하기](04-dock-print-and-build.md) | 02-dock | 지금 (01과 같이 해도 됨) | 0/8 | 0/41 |
+| 05 | [로봇을 손으로 dock에 넣어 보기](05-dock-robot-hand-test.md) | 02-dock | 로봇 도착 후, 04 끝난 뒤 | 0/5 | 0/21 |
 
-다음 단계(소리 AI 학습, 로봇에서 시험, 실사용 2주)는 앞 체크리스트가 끝나 갈 때 에이전트가 새 체크리스트로 만든다.
+번호는 하는 순서지만, 04는 로봇이 필요 없어서 01과 나란히 지금 해도 된다.
+
+다음 단계(소리 AI 학습, 로봇에서 시험, 실사용 2주, 자동 도킹)는 앞 체크리스트가 끝나 갈 때 에이전트가 새 체크리스트로 만든다.
 
 ## 끝난 체크리스트
 - 아직 없음
@@ -35,3 +39,4 @@ tags: [human-todo]
 ## 근거
 - [체크리스트 규칙](../00-system/conventions/checklist.md)
 - [01-welcome 상태 보드](../01-welcome/_graph/index.md)
+- [02-dock 상태 보드](../02-dock/_graph/index.md)
