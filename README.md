@@ -1,5 +1,6 @@
 # Microduck plans
 <img src="pics/microduck_thought_graph.png" width="500" height="500" alt="microduck 지식 그래프">
+
 Pollen Robotics의 두 발 로봇 **microduck**을 내 입맛대로 학습시키기 위한 **계획 저장소**다.
 코드는 두지 않는다. Markdown(과 그림 PNG)만 두고, **Obsidian vault**로 열어 **second-brain**처럼 쓴다.
 노트는 frontmatter와 상태값을 가지고, wikilink로 서로 이어진다. Claude가 이 그래프를 관리하고 나는 읽고 체크한다. 아래의 구성은 필요에 따라 최신화된다.
