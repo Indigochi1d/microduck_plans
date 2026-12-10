@@ -3,7 +3,7 @@ id: view-20261204-human-todo-readme
 kind: view
 status: active
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-10
 tags: [human-todo]
 ---
 
@@ -35,7 +35,7 @@ tags: [human-todo]
 
 | # | 주제 | 언제 | 항목 | 행동 |
 |---|------|------|------|------|
-| 01 | [충전 dock 출력하고 조립하기](02-dock/01-print-and-build.md) | 지금 | 0/8 | 0/41 |
+| 01 | [충전 dock 출력하고 조립하기](02-dock/01-print-and-build.md) | 지금 | 0/8 | 0/42 |
 | 02 | [로봇을 손으로 dock에 넣어 보기](02-dock/02-robot-hand-test.md) | 로봇 도착 후, 02-dock/01 끝난 뒤 | 0/5 | 0/21 |
 
 지금 할 수 있는 것: 01-welcome/01, 02-dock/01. 로봇이 오면 01-welcome/02와 02-dock/02의 1번(충전 확인)을 같이 하면 좋다.

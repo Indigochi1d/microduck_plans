@@ -3,7 +3,7 @@ id: moc-20261204-dock
 kind: map
 status: evergreen
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-10
 tags: [dock, moc]
 ---
 
@@ -40,7 +40,7 @@ microduck-playground의 MicroDock v3를 3D 프린터로 만들어 충전 거치�
 ### 사람용 체크리스트
 | 체크리스트 | 진행 |
 |------------|------|
-| [[90-human-todo/02-dock/01-print-and-build]] | 항목 0/8, 행동 0/41 |
+| [[90-human-todo/02-dock/01-print-and-build]] | 항목 0/8, 행동 0/42 |
 | [[90-human-todo/02-dock/02-robot-hand-test]] | 항목 0/5, 행동 0/21 |
 
 ## Core Notes
