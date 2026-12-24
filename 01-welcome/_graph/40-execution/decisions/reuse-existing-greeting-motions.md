@@ -3,7 +3,7 @@ id: dec-20261130-reuse-existing-greeting-motions
 kind: decision
 status: active
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-24
 decision_status: proposed
 goal: 01-welcome
 tags: [greeting, behavior]
@@ -32,4 +32,5 @@ tags: [greeting, behavior]
 A로 시작하고, 부족하면 B, 그래도 부족하면 C.
 
 ## Consequences
+- C까지 가면 비슷한 기존 학습 환경을 바탕으로 하고 공통 규격(61D → 14D)을 지킨다 ([[01-welcome/_graph/40-execution/projects/greeting-behavior-design]] "3단계(학습)를 하게 되면").
 - 어떤 조합을 쓸지는 사용자가 고른다 ([[01-welcome/_graph/40-execution/tasks/choose-greeting-motions]]).

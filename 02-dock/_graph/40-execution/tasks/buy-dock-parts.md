@@ -3,7 +3,7 @@ id: task-20261204-buy-dock-parts
 kind: task
 status: active
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-24
 goal: 02-dock
 priority: p1
 blocked_by: []
@@ -17,9 +17,10 @@ tags: [dock]
 
 ## Related
 - [[02-dock/_graph/20-workbench/literature/microdock-v3-build]]
+- [[02-dock/_graph/10-lake/sources/microduck-playground-microdock-2026-12-24]]
 
 ## Task
-덮개는 Auravale 자석 USB-C 어댑터와 goobay 74441 가로형 꺾임 어댑터 치수에 맞춰져 있다. 둘 다 아마존 유럽 링크뿐이라 직구가 기본이다. 케이블은 플러그 폭 12.3mm, 두께 6.4mm 이하의 얇은 것.
+덮개는 Auravale 자석 USB-C 어댑터와 goobay 74441 가로형 꺾임 어댑터 치수에 맞춰져 있다. 레포의 나라별 구매 안내에 한국이 없어 직구가 기본이다 (2026-12-24 확인: 자석은 Amazon.de, 꺾임은 reichelt). 케이블은 플러그 폭 12.3mm, 두께 6.4mm 이하의 얇은 것.
 
 ## Done Criteria
 - [ ] 자석 어댑터 주문

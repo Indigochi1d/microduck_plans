@@ -3,7 +3,7 @@ id: moc-20261130-welcome
 kind: map
 status: evergreen
 created: 2026-11-30
-updated: 2026-12-04
+updated: 2026-12-24
 tags: [welcome, moc]
 ---
 
@@ -17,7 +17,7 @@ tags: [welcome, moc]
 
 ![Fig. 1. 현관 도어락 소리를 들은 뒤 반기기까지 이어지는 흐름](../figs/fig1-welcome-flow.png)
 
-## 상태 보드 (2026-12-04)
+## 상태 보드 (2026-12-24)
 
 사람이 하는 작업의 진행은 체크리스트가 원본이다. 세션을 시작하면 체크리스트를 먼저 읽고 이 표를 맞춘다 ([[00-system/conventions/checklist]]).
 

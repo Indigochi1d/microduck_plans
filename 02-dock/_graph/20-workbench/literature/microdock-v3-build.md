@@ -3,7 +3,7 @@ id: lit-20261204-microdock-v3-build
 kind: literature
 status: distilled
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-24
 tags: [dock, hardware, 3d-print]
 claims:
   - MicroDock v3는 출력 부품 6개(+선택 시험판 1개)와 필라멘트 핀 2개로 되어 있고, 나사와 접착제가 없다.
@@ -12,7 +12,7 @@ claims:
   - 가장 까다로운 출력은 0.4mm 판이 들어간 스프링 부품(판 4)이다.
   - 로봇 포트 위치는 사진으로 추정한 값이라 실물로 재야 한다.
 questions:
-  - 한국에서 Auravale 어댑터와 goobay 74441을 어디서 살 수 있나? (아마존 유럽 직구가 기본)
+  - 한국에서 Auravale 어댑터와 goobay 74441을 어디서 살 수 있나? (레포의 나라별 구매 안내에 한국 없음, 직구가 기본. 2026-12-24)
   - Bambu P1S가 아닌 프린터에서 판 4의 0.4mm 판이 제대로 나오나?
   - 받을 로봇의 USB-C 포트 높이와 껍데기 홈 폭이 추정값(4.5mm, 12mm)과 맞나?
 ---
@@ -21,6 +21,7 @@ questions:
 
 ## Derived From
 - [[02-dock/_graph/10-lake/sources/microduck-playground-microdock-2026-12-04]]
+- [[02-dock/_graph/10-lake/sources/microduck-playground-microdock-2026-12-24]]: 출력 파일 변경 없음, 구매처 갱신
 
 ## Related
 - [[02-dock/_graph/index]]
@@ -52,7 +53,7 @@ questions:
 
 ## Interpretation
 - 로봇 없이 할 수 있는 일(출력, 조립, 덮개 움직임 확인, 자석-케이블 경로로 휴대폰 충전 시험)과 로봇이 와야 할 일(포트 실측, 손 도킹)을 나눌 수 있다.
-- 구매 부품은 유럽 아마존 링크뿐이라 배송이 길다. 로봇이 USB-C로 충전되는지 모르는 상태에서 사면 쓸모없어질 위험이 있지만 금액이 작다(약 €15~20 + 케이블).
+- 구매 부품은 유럽 아마존 링크뿐이라 배송이 길다. 로봇이 USB-C로 충전되는지 모르는 상태에서 사면 쓸모없어질 위험이 있지만 부품값은 작다(약 €15~20 + 케이블). 다만 배송비가 더 클 수 있다 (안내의 일본 예: 약 €36).
 - 출력 대행을 쓰면 판 4는 "PLA, 0.4mm 노즐, Arachne, 서포트 없음, 눕혀서"를 반드시 지정해야 한다.
 
 ## Promotion Candidates

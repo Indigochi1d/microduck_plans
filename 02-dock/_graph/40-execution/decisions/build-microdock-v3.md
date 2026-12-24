@@ -3,7 +3,7 @@ id: dec-20261204-build-microdock-v3
 kind: decision
 status: active
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-24
 decision_status: proposed
 goal: 02-dock
 tags: [dock, hardware]
@@ -29,7 +29,7 @@ tags: [dock, hardware]
 | dock 없이 예비 배터리 | 출력·통합 없음 | 사람이 갈아 끼워야 함 |
 
 ## Decision
-(제안) v3를 만든다. 정책은 v2와 같아서 v3를 골라도 잃는 게 없다.
+(제안) v3를 만든다. 도킹 정책은 v2와 같고, 실물에서 성공한 이탈 정책 `hood_undock`은 v3 dock에 맞춰 학습됐다.
 
 ## Consequences
 - 자석 USB-C 어댑터(Auravale), 90° 가로형 어댑터(goobay 74441)를 사야 한다.

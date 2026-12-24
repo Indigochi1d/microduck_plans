@@ -3,7 +3,7 @@ id: view-20261204-dock-print-and-build
 kind: view
 status: active
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-24
 tags: [dock, 3d-print]
 ---
 
@@ -49,12 +49,12 @@ tags: [dock, 3d-print]
 
 | 부품 | 제품 | 주의 |
 |------|------|------|
-| 자석 USB-C 어댑터 2개 묶음 | Auravale 240 W (아마존 유럽 B0GWQ71YND) | 24핀, CC 신호 통과 (충전기가 켜지려면 필요). 어댑터는 덮개, 팁은 로봇에 |
-| 90° USB-C 어댑터 | goobay 74441 **가로형** (USB4) | 세로형, U자형(74442~74446)은 안 맞음 |
+| 자석 USB-C 어댑터 2개 묶음 | Auravale 240 W (아마존 독일 B0GWQ71YND) | 24핀, CC 신호 통과 (충전기가 켜지려면 필요). 어댑터는 덮개, 팁은 로봇에 |
+| 90° USB-C 어댑터 | goobay 74441 **가로형** (USB4), [reichelt](https://www.reichelt.com/de/en/shop/product/usb_4_0_adapter_usb-c_plug_usb-c_socket_horizontal_shape-386394) | 세로형, U자형(74442~74446)은 안 맞음 |
 | 케이블 | 얇고 부드러운 USB-C. 기본은 애플 60 W | dock 쪽 플러그 폭 12.3mm, 두께 6.4mm 이하. 굵거나 뻣뻣하면 덮개를 민다 |
 | 충전기 | 아무 USB-C 폰 충전기 | |
 
-두 어댑터는 국내 판매처가 확인되지 않아 해외직구가 기본이다. 비슷한 제품으로 바꾸려면 먼저 치수를 비교한다.
+두 어댑터는 국내 판매처가 확인되지 않아 해외직구가 기본이다. 레포가 권하는 [나라별 구매 안내](https://microduckplayground.com/microdock/#to-buy)에도 한국은 없다 (12/24 확인). 배송비가 부품값보다 클 수 있다. 유럽 밖에서 구하기 쉬운 어댑터를 시험 중이라고 하니 주문 전에 안내를 다시 본다. 비슷한 제품으로 바꾸려면 먼저 치수를 비교한다.
 
 ## 4. 조립 (설명서 13단계 요약)
 1. 스프링 부품을 앞판 돌기에 끼우고 핀으로 고정
@@ -76,3 +76,4 @@ tags: [dock, 3d-print]
 - [출력 절차 (runbook)](_graph/40-execution/runbooks/dock-printing.md)
 - [조립 절차 (runbook)](_graph/40-execution/runbooks/dock-assembly.md)
 - [레포 스냅샷](_graph/10-lake/sources/microduck-playground-microdock-2026-12-04.md)
+- [레포 스냅샷 (12/24, 출력 파일 변경 없음)](_graph/10-lake/sources/microduck-playground-microdock-2026-12-24.md)

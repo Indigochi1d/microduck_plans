@@ -3,7 +3,7 @@ id: todo-20261204-dock-print-and-build
 kind: checklist
 status: active
 created: 2026-12-04
-updated: 2026-12-10
+updated: 2026-12-24
 goal: 02-dock
 objective: "로봇이 오기 전에 충전 dock(MicroDock v3)을 3D 프린터로 출력하고 조립해서, 로봇 없이 확인할 수 있는 것을 모두 확인한다"
 when: "지금"
@@ -156,15 +156,17 @@ dock은 로봇 자신의 USB-C 포트로 충전한다. 레포에 따르면 **베
 작업 노트: [print-dock-parts](../../02-dock/_graph/40-execution/tasks/print-dock-parts.md)
 
 ### 4. 부품 주문하기
-| 부품 | 제품 | 어디서 | 가격 (2026-11) |
+| 부품 | 제품 | 어디서 | 가격 (2026-12, 배송비 별도) |
 |------|------|--------|----------------|
-| 자석 USB-C 어댑터 2개 묶음 (24핀, CC 통과) | Auravale 240 W | 아마존 독일 `amazon.de/dp/B0GWQ71YND` (프랑스·이탈리아·스페인도 같은 번호) | €9~13 |
-| 90° 가로형 USB-C 어댑터 | goobay 74441 (USB4) | 아마존 프랑스·이탈리아 `B0DHCW7VTP`, goobay 공식 | 약 €6 |
+| 자석 USB-C 어댑터 2개 묶음 (24핀, CC 통과) | Auravale 240 W | [아마존 독일](https://www.amazon.de/dp/B0GWQ71YND) (한국 배송은 결제 화면에서 확인) | 약 €10 |
+| 90° 가로형 USB-C 어댑터 | goobay 74441 (USB4) | [reichelt](https://www.reichelt.com/de/en/shop/product/usb_4_0_adapter_usb-c_plug_usb-c_socket_horizontal_shape-386394) (사이트에서 나라 선택) | 약 €5.5 |
 | 케이블 | 얇고 부드러운 USB-C. 기본은 애플 60 W (1m) | 국내 매장 | 약 2.5만 원 |
 | 충전기 | 아무 USB-C 폰 충전기 | 집에 있는 것 | |
 
+- 레포가 권하는 [나라별 구매 안내](https://microduckplayground.com/microdock/#to-buy)에 한국은 없다 (12/24 확인). 유럽 밖에서 구하기 쉬운 어댑터를 시험 중이라고 하니 **주문 전에 한 번 더 본다.**
+- 배송비를 먼저 확인한다. 안내의 일본 예는 두 곳 합쳐 약 €36로 부품값보다 비싸다.
 - **같은 제품을 사야 한다.** 덮개 안쪽이 이 두 어댑터 치수에 맞춰져 있다. goobay의 세로형, U자형(74442~74446)은 안 맞는다.
-- 비슷한 알리 제품으로 바꾸고 싶으면 먼저 에이전트와 치수를 비교한다.
+- 자석 어댑터는 안내에 [알리 제품](https://www.aliexpress.com/item/1005009916192863.html)(약 $5)도 있다. 같은 공장 제품이라고 하지만 **dock에서 시험되지 않았다.** 이걸 사면 시험판(5번)에 꼭 먼저 끼워 본다. 다른 제품은 먼저 에이전트와 치수를 비교한다.
 - 케이블 플러그는 폭 12.3mm, 두께 6.4mm 이하. 굵거나 뻣뻣하면 떠 있는 덮개를 민다.
 
 작업 노트: [buy-dock-parts](../../02-dock/_graph/40-execution/tasks/buy-dock-parts.md)

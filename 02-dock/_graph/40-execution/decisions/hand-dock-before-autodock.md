@@ -3,7 +3,7 @@ id: dec-20261204-hand-dock-before-autodock
 kind: decision
 status: active
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-24
 decision_status: proposed
 goal: 02-dock
 tags: [dock, autonomy]
@@ -19,7 +19,7 @@ tags: [dock, autonomy]
 - [[02-dock/_graph/40-execution/projects/dock-project]]
 
 ## Context
-정책 파일은 있지만 로봇에서 돈 적이 없고, 태그 인식·전환·USB 전원 감지·이탈 판단은 로봇 코드가 없다. 자석 힘, 지연, 바닥 마찰도 실측 전이다.
+이탈 정책은 실물 1대에서 성공했지만 도킹 정책과 전체 루틴은 로봇에서 돈 적이 없다 (2026-12-24 갱신). 우리 dock의 자석 힘, 바닥 마찰, 충전 때 전압 변화도 실측 전이다.
 
 ## Options
 | 선택지 | 장점 | 단점 |
@@ -28,7 +28,7 @@ tags: [dock, autonomy]
 | 바로 자동 도킹 | 빠를 수 있음 | 실패 원인이 하드웨어인지 코드인지 구분이 어려움 |
 
 ## Decision
-(제안) 손 도킹으로 하드웨어를 확인한 뒤, 엉덩이 이동 정책만 로봇에서 시험하고, 마지막에 앞뒤 동작을 붙인다.
+(제안) 손 도킹으로 하드웨어를 확인한 뒤, 이탈 동작부터 로봇에서 시험하고, 마지막에 전체 루틴을 돌린다. 자세한 순서는 [[02-dock/_graph/40-execution/decisions/repo-routine-before-autod]].
 
 ## Consequences
 - 자동 도킹 계획은 손 도킹 결과를 본 뒤 [[02-dock/_graph/40-execution/tasks/plan-autodock-integration]]에서 만든다.

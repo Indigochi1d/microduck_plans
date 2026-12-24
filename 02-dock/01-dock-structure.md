@@ -3,7 +3,7 @@ id: view-20261204-dock-structure
 kind: view
 status: active
 created: 2026-12-04
-updated: 2026-12-04
+updated: 2026-12-24
 tags: [dock, hardware]
 ---
 
@@ -44,8 +44,8 @@ MicroDock v3는 **계란 모양 판** 앞에 **충전 단자가 든 덮개(hood)
    - 덮개 옆벽이 로봇을 가운데로 모은다.
    - 덮개가 등에 최대 약 14mm 올라타며 옆으로 따라간다.
    - 어댑터 둘레 경사면이 마지막 1mm를 안내하고 자석이 붙인다.
-4. USB 전원이 들어오면 멈추고 앉은 채 충전한다.
-5. 다 차면 앞으로 엉덩이 이동해 자석에서 떨어진다 (약 1.3초, 이탈 정책) → 일어서서 걸어 나간다.
+4. 배터리 전압이 오르면(충전이 시작되면) 멈추고 앉은 채 충전한다. 로봇은 USB 전원을 직접 감지하지 못한다.
+5. 다 차면 앞으로 엉덩이 이동해 자석에서 떨어진다 (이탈 정책 `hood_undock`, 시뮬레이션에서 1초 안) → 일어서서 걸어 나간다.
 
 ## 전제
 - **로봇이 USB-C로 충전돼야 한다.** dock에는 배터리 접점이 따로 없다. 베타 보드는 USB-C가 5V에만 닿아 충전이 안 되고, Pollen은 양산형에는 온보드 충전이 있다고 답했다.
@@ -54,4 +54,5 @@ MicroDock v3는 **계란 모양 판** 앞에 **충전 단자가 든 덮개(hood)
 ## 근거
 - [dock 만들기 해석](_graph/20-workbench/literature/microdock-v3-build.md)
 - [레포 스냅샷](_graph/10-lake/sources/microduck-playground-microdock-2026-12-04.md)
+- [레포 스냅샷 (12/24)](_graph/10-lake/sources/microduck-playground-microdock-2026-12-24.md)
 - [이슈 #174 스냅샷](_graph/10-lake/sources/microduck-issue-174-2026-12-04.md)

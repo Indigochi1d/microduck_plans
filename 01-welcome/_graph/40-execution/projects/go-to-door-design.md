@@ -3,7 +3,7 @@ id: prj-20261130-go-to-door-design
 kind: project
 status: active
 created: 2026-11-30
-updated: 2026-11-30
+updated: 2026-12-24
 goal: 01-welcome
 component: navigation
 tags: [navigation, mapd, design]
@@ -46,7 +46,7 @@ tags: [navigation, mapd, design]
 - 현관 위치를 계산할 수 없으므로 이동하지 않고 제자리에서 반응만 한다.
 
 ### 걷기
-- 기존 걷기 정책에 `robot.move`(속도 / 회전)를 보낸다.
+- 기존 걷기 정책에 `robot.move`(속도 / 회전)를 보낸다. **이동을 위한 새 학습은 하지 않는다.** 이 목표에서 꼭 학습할 것은 소리 분류기뿐이다.
 - 이동 중에는 고개를 앞으로 고정해 ToF가 앞을 보게 한다.
 
 ### 안전
